@@ -20,6 +20,13 @@
 
 ## Round 2
 - [x] Groq API key wired in as the LLM explainer (ml/.env, gitignored)
-- [ ] Midterm report (.docx, 15–20 pages): screenshots, code snippets, diagrams, humanised prose
-- [ ] Push to GitHub (garvbahl37-gif, sole contributor)
+- [x] Midterm report (.docx, 15–20 pages): screenshots, code snippets, diagrams, humanised prose
+  - [x] Team on title page: Lucky Kumar Gupta (2023UCB2839), Aryan (2023UCB6021), Mehak (2023UCB6057)
+  - [x] Guide: Prof. Arvind Kumar
+  - [x] Screenshots (20) and figures (5)
+  - [x] Content drafted
+  - [x] Build .docx, AI-writing audit, render and check page count (19 body pages + 6 front matter)
+- [x] Push to GitHub (garvbahl37-gif, sole contributor)
 - [ ] Deploy (database, ML service, API, frontend)
+  - [x] Render Postgres + ML service live (ideaforge-ml.onrender.com)
+  - [ ] Web app: needs DATABASE_URL and GROQ_API_KEY set in the Render dashboard

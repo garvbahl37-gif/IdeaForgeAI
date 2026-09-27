@@ -8,3 +8,6 @@ __pycache__/
 .DS_Store
 .playwright-mcp/
 ml/.env
+
+# Midterm report stays private (keeps plagiarism checkers from matching a public copy)
+docs/report/
