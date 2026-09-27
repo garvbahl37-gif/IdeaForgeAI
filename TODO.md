@@ -27,9 +27,7 @@
   - [x] Content drafted
   - [x] Build .docx, AI-writing audit, render and check page count (19 body pages + 6 front matter)
 - [x] Push to GitHub (garvbahl37-gif, sole contributor)
-- [ ] Report: remove GitHub URL; update deployment rows to Vercel
+- [x] Report: remove GitHub URL; update deployment rows to Vercel
 - [x] Deploy on Vercel (services: web, api, ml container; Neon Postgres) → https://ideaforge-ai-rouge.vercel.app
   - [ ] GROQ_API_KEY to be added in Vercel project settings (user)
-- [ ] Deploy (database, ML service, API, frontend)
-  - [x] Render Postgres + ML service live (ideaforge-ml.onrender.com)
-  - [ ] Web app: needs DATABASE_URL and GROQ_API_KEY set in the Render dashboard
+- [x] Earlier Render deploy superseded by Vercel (Render services can be deleted)
