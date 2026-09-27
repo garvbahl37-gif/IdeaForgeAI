@@ -1,0 +1,7 @@
+# Training, tests, report figures and the optional Claude explainer.
+-r requirements.txt
+scikit-learn>=1.5
+anthropic>=0.40
+pytest>=8
+matplotlib>=3.9
+uvicorn[standard]>=0.30

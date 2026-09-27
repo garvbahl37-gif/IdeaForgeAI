@@ -1,0 +1,17 @@
+# Never upload secrets, local environments or build junk
+.env
+**/.env
+ml/.venv
+**/node_modules
+**/__pycache__
+.pytest_cache
+ml/artifacts/models
+docs/report
+.playwright-mcp
+frontend/dist
+.env.local
+**/.env.local
+.vercel
+.agents
+.claude
+skills-lock.json

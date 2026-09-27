@@ -12,8 +12,6 @@ from pathlib import Path
 import lightgbm as lgb
 import numpy as np
 import xgboost as xgb
-from sklearn.metrics import mean_absolute_error, r2_score
-from sklearn.model_selection import train_test_split
 
 from .features import FEATURE_LABELS, FEATURE_NAMES
 
@@ -37,6 +35,10 @@ class ScoringModels:
     # ---- training -------------------------------------------------------
     @classmethod
     def train(cls, X: np.ndarray, labels: dict[str, np.ndarray]) -> tuple["ScoringModels", dict]:
+        # scikit-learn is only needed for training, not for serving.
+        from sklearn.metrics import mean_absolute_error, r2_score
+        from sklearn.model_selection import train_test_split
+
         models, desc, metrics = {}, {}, {}
         for target in TARGETS:
             y = labels[target]
@@ -67,10 +69,9 @@ class ScoringModels:
 
     @classmethod
     def load(cls, directory: Path) -> "ScoringModels":
-        feas = xgb.XGBRegressor()
-        feas.load_model(str(directory / "feasibility.xgb.json"))
+        # Raw Booster (not XGBRegressor) so serving doesn't need scikit-learn.
         models = {
-            "feasibility": feas,
+            "feasibility": xgb.Booster(model_file=str(directory / "feasibility.xgb.json")),
             "originality": lgb.Booster(model_file=str(directory / "originality.lgb.txt")),
             "market_demand": lgb.Booster(model_file=str(directory / "market_demand.lgb.txt")),
         }
@@ -81,7 +82,8 @@ class ScoringModels:
         m = self.models[target]
         row = x.reshape(1, -1)
         if target == "feasibility":
-            return m.get_booster().predict(xgb.DMatrix(row, feature_names=None), pred_contribs=True)[0]
+            booster = m if isinstance(m, xgb.Booster) else m.get_booster()
+            return booster.predict(xgb.DMatrix(row), pred_contribs=True)[0]
         booster = m.booster_ if hasattr(m, "booster_") else m
         return np.asarray(booster.predict(row, pred_contrib=True, num_threads=1))[0]
 

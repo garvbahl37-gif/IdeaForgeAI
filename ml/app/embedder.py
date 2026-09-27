@@ -6,6 +6,7 @@ queries, so the choice is persisted in artifacts/meta.json.
 """
 from __future__ import annotations
 
+import os
 import pickle
 from pathlib import Path
 
@@ -27,11 +28,24 @@ class Embedder:
         raise NotImplementedError
 
 
+def _model_cache(cache_dir: Path) -> Path:
+    """Use ml/artifacts/models when writable; fall back to /tmp on read-only hosts (e.g. Vercel)."""
+    try:
+        cache_dir.mkdir(parents=True, exist_ok=True)
+        if os.access(cache_dir, os.W_OK):
+            return cache_dir
+    except OSError:
+        pass
+    tmp = Path(os.environ.get("TMPDIR", "/tmp")) / "ideaforge-models"
+    tmp.mkdir(parents=True, exist_ok=True)
+    return tmp
+
+
 class FastEmbedder(Embedder):
     def __init__(self, cache_dir: Path):
         from fastembed import TextEmbedding
 
-        self.model = TextEmbedding(FASTEMBED_MODEL, cache_dir=str(cache_dir))
+        self.model = TextEmbedding(FASTEMBED_MODEL, cache_dir=str(_model_cache(cache_dir)))
         self.name = f"{FASTEMBED_MODEL} (fastembed ONNX, 384-d)"
 
     def embed(self, texts):

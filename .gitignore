@@ -11,3 +11,10 @@ ml/.env
 
 # Midterm report stays private (keeps plagiarism checkers from matching a public copy)
 docs/report/
+.vercel
+.env*
+
+# Local AI-agent tooling (installed by integrations), not part of the app
+.agents/
+.claude/
+skills-lock.json

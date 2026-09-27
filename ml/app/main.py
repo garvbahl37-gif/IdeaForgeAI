@@ -15,7 +15,7 @@ state: dict = {}
 
 @asynccontextmanager
 async def lifespan(_: FastAPI):
-    state["engine"] = Engine.load()
+    engine()
     yield
 
 
@@ -24,6 +24,9 @@ app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["*"], all
 
 
 def engine() -> Engine:
+    # Loaded lazily too, for serverless runtimes that skip ASGI lifespan events.
+    if "engine" not in state:
+        state["engine"] = Engine.load()
     return state["engine"]
 
 
