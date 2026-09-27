@@ -1,0 +1,42 @@
+# Render blueprint: Postgres + ML service + web app (API serving the built frontend).
+databases:
+  - name: ideaforge-db
+    plan: free
+    region: singapore
+
+services:
+  - type: web
+    name: ideaforge-ml
+    runtime: python
+    plan: free
+    region: singapore
+    buildCommand: pip install -r ml/requirements.txt
+    startCommand: cd ml && uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: GROQ_API_KEY
+        sync: false
+
+  - type: web
+    name: ideaforge
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: npm ci --prefix server && npm ci --prefix frontend && npm run build --prefix frontend
+    startCommand: node server/src/index.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        fromDatabase:
+          name: ideaforge-db
+          property: connectionString
+      - key: JWT_SECRET
+        generateValue: true
+      - key: ML_URL
+        value: https://ideaforge-ml.onrender.com
+      - key: ML_TIMEOUT_MS
+        value: "90000"

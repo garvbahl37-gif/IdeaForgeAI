@@ -1,3 +1,5 @@
+import { existsSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 import cors from 'cors';
 import express from 'express';
 import helmet from 'helmet';
@@ -19,6 +21,14 @@ export function createApp() {
   app.use('/api', publicRoutes);
   app.use('/api/auth', authRoutes);
   app.use('/api/ideas', ideaRoutes);
+
+  // In production the API also serves the built frontend, with an SPA fallback
+  // so deep links like /app/ideas/:id survive a page refresh.
+  const dist = fileURLToPath(new URL('../../frontend/dist', import.meta.url));
+  if (existsSync(dist)) {
+    app.use(express.static(dist, { maxAge: '1h', index: false }));
+    app.get(/^(?!\/api(\/|$)).*/, (_req, res) => res.sendFile('index.html', { root: dist }));
+  }
 
   app.use(notFound);
   app.use(errorHandler);
