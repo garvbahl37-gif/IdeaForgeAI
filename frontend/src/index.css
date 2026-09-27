@@ -1,0 +1,150 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/hanken-grotesk';
+@import '@fontsource-variable/big-shoulders-display';
+
+/*
+  IdeaForge tokens.
+  Base: cool mill-scale steel and graphite ink.
+  Temper scale: the oxide colours steel shows as it is heated, from straw to
+  peacock blue. Used only to encode score strength, never as decoration.
+*/
+@theme {
+  --font-sans: 'Hanken Grotesk Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Big Shoulders Display Variable', 'Hanken Grotesk Variable', sans-serif;
+
+  --color-mill: #e6e9eb;
+  --color-sheet: #f4f6f7;
+  --color-plate: #d9dee2;
+  --color-rule: #c3cad1;
+  --color-ink: #1c232d;
+  --color-ink-2: #465262;
+  --color-ink-3: #6f7b8a;
+
+  --color-straw: #d9b45a;
+  --color-straw-ink: #7a5d12;
+  --color-bronze: #b06a2c;
+  --color-bronze-ink: #8a4e1a;
+  --color-violet: #6b3c8c;
+  --color-peacock: #2a5c9a;
+
+  --color-positive: #2a5c9a;
+  --color-negative: #b06a2c;
+  --color-danger: #a4322a;
+
+  --radius-control: 6px;
+  --radius-panel: 14px;
+}
+
+@layer base {
+  html {
+    background: var(--color-mill);
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.6;
+    font-feature-settings: 'ss01', 'tnum' 0;
+  }
+  h1, h2, h3 {
+    font-family: var(--font-display);
+    line-height: 1.02;
+    letter-spacing: -0.005em;
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  ::selection {
+    background: color-mix(in oklab, var(--color-peacock) 25%, transparent);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-peacock);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+}
+
+@layer components {
+  .tnum {
+    font-variant-numeric: tabular-nums;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    height: 2.75rem;
+    padding: 0 1.25rem;
+    border-radius: var(--radius-control);
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: background-color 150ms, color 150ms, box-shadow 150ms;
+    white-space: nowrap;
+  }
+  .btn-primary {
+    background: var(--color-ink);
+    color: var(--color-sheet);
+  }
+  .btn-primary:hover {
+    background: #2d3744;
+  }
+  .btn-primary:disabled {
+    background: var(--color-ink-3);
+    cursor: not-allowed;
+  }
+  .btn-quiet {
+    color: var(--color-ink);
+    box-shadow: inset 0 0 0 1px var(--color-rule);
+  }
+  .btn-quiet:hover {
+    background: var(--color-sheet);
+  }
+  .field {
+    width: 100%;
+    background: var(--color-sheet);
+    border-radius: var(--radius-control);
+    box-shadow: inset 0 0 0 1px var(--color-rule);
+    padding: 0.7rem 0.85rem;
+    color: var(--color-ink);
+    transition: box-shadow 150ms;
+  }
+  .field::placeholder {
+    color: var(--color-ink-3);
+  }
+  .field:hover {
+    box-shadow: inset 0 0 0 1px var(--color-ink-3);
+  }
+  .field:focus {
+    outline: none;
+    box-shadow: inset 0 0 0 2px var(--color-peacock);
+  }
+  .label {
+    display: block;
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-bottom: 0.4rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  html, body {
+    background: white;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-break {
+    break-before: page;
+  }
+}

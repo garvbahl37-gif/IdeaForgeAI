@@ -1,0 +1,530 @@
+{
+ "innovation_score": 74.5,
+ "band": "strong",
+ "scores": {
+  "originality": {
+   "value": 78.5,
+   "band": "strong",
+   "model": "LightGBM regressor (400 trees, 24 leaves)",
+   "base": 47.49,
+   "contributions": [
+    {
+     "feature": "max_similarity",
+     "label": "Closest existing match",
+     "value": 0.518,
+     "impact": 20.91
+    },
+    {
+     "feature": "mean_top5_similarity",
+     "label": "Crowding among the top 5 matches",
+     "value": 0.43,
+     "impact": 6.23
+    },
+    {
+     "feature": "term_novelty",
+     "label": "Vocabulary not seen in existing work",
+     "value": 0.385,
+     "impact": 2.35
+    },
+    {
+     "feature": "neighbourhood_density",
+     "label": "Close competitors in the neighbourhood",
+     "value": 0.0,
+     "impact": 1.79
+    },
+    {
+     "feature": "specificity",
+     "label": "How specific the description is",
+     "value": 0.479,
+     "impact": -0.43
+    },
+    {
+     "feature": "patent_share",
+     "label": "Share of matches that are patents",
+     "value": 0.196,
+     "impact": -0.25
+    },
+    {
+     "feature": "recent_activity",
+     "label": "Recent activity in this space",
+     "value": 0.109,
+     "impact": 0.21
+    },
+    {
+     "feature": "cat_research",
+     "label": "Framed as research",
+     "value": 0.0,
+     "impact": 0.18
+    }
+   ]
+  },
+  "feasibility": {
+   "value": 81.3,
+   "band": "exceptional",
+   "model": "XGBoost regressor (450 trees, depth 5)",
+   "base": 76.82,
+   "contributions": [
+    {
+     "feature": "technical_complexity",
+     "label": "Technical complexity signals",
+     "value": 0.0,
+     "impact": 3.9
+    },
+    {
+     "feature": "regulatory_risk",
+     "label": "Regulatory exposure",
+     "value": 0.0,
+     "impact": 2.24
+    },
+    {
+     "feature": "data_availability",
+     "label": "Available data and building blocks",
+     "value": 0.096,
+     "impact": -1.39
+    },
+    {
+     "feature": "specificity",
+     "label": "How specific the description is",
+     "value": 0.479,
+     "impact": -0.87
+    },
+    {
+     "feature": "cat_product",
+     "label": "Framed as a product",
+     "value": 0.0,
+     "impact": -0.78
+    },
+    {
+     "feature": "ai_dependency",
+     "label": "Reliance on AI components",
+     "value": 0.0,
+     "impact": 0.76
+    },
+    {
+     "feature": "mean_top5_similarity",
+     "label": "Crowding among the top 5 matches",
+     "value": 0.43,
+     "impact": 0.45
+    },
+    {
+     "feature": "patent_share",
+     "label": "Share of matches that are patents",
+     "value": 0.196,
+     "impact": 0.27
+    }
+   ]
+  },
+  "market_demand": {
+   "value": 62.4,
+   "band": "strong",
+   "model": "LightGBM regressor (400 trees, 24 leaves)",
+   "base": 58.46,
+   "contributions": [
+    {
+     "feature": "monetization_signal",
+     "label": "Monetisation thinking",
+     "value": 1.0,
+     "impact": 5.98
+    },
+    {
+     "feature": "problem_clarity",
+     "label": "Clarity of the problem and user",
+     "value": 0.0,
+     "impact": -3.28
+    },
+    {
+     "feature": "max_similarity",
+     "label": "Closest existing match",
+     "value": 0.518,
+     "impact": 2.35
+    },
+    {
+     "feature": "market_size_prior",
+     "label": "Size of the target market",
+     "value": 0.7,
+     "impact": -2.27
+    },
+    {
+     "feature": "recent_activity",
+     "label": "Recent activity in this space",
+     "value": 0.109,
+     "impact": -1.81
+    },
+    {
+     "feature": "startup_share",
+     "label": "Share of matches that are startups",
+     "value": 0.515,
+     "impact": 1.55
+    },
+    {
+     "feature": "cat_research",
+     "label": "Framed as research",
+     "value": 0.0,
+     "impact": 1.31
+    },
+    {
+     "feature": "neighbourhood_density",
+     "label": "Close competitors in the neighbourhood",
+     "value": 0.0,
+     "impact": -0.85
+    }
+   ]
+  }
+ },
+ "query_point": {
+  "x": 0.3509,
+  "y": 0.6044
+ },
+ "similar": [
+  {
+   "id": "stu-059",
+   "title": "DeHaat",
+   "source": "startup",
+   "year": 2012,
+   "domain": "agriculture",
+   "x": 0.4356,
+   "y": 0.7179,
+   "summary": "An Indian agritech platform giving farmers seeds, fertilisers, crop advisory and market linkages through village micro-entrepreneurs and an app.",
+   "tags": [
+    "farmer marketplace",
+    "crop advisory",
+    "market linkage",
+    "rural distribution",
+    "emerging markets"
+   ],
+   "org": "Green Agrevolution",
+   "url": "https://agrevolution.in",
+   "similarity": 0.399
+  },
+  {
+   "id": "stu-053",
+   "title": "NoBroker",
+   "source": "startup",
+   "year": 2014,
+   "domain": "real-estate",
+   "x": 0.4463,
+   "y": 0.7518,
+   "summary": "An Indian property platform connecting owners and tenants directly without brokers, with rental agreements, packers and home services.",
+   "tags": [
+    "marketplace",
+    "brokerage-free",
+    "rental agreements",
+    "subscription",
+    "home services"
+   ],
+   "org": "NoBroker Technologies",
+   "url": "https://www.nobroker.in",
+   "similarity": 0.345
+  },
+  {
+   "id": "pap-034",
+   "title": "Predicting bike-sharing demand with spatio-temporal graph networks",
+   "source": "paper",
+   "year": 2020,
+   "domain": "mobility",
+   "x": 0.2627,
+   "y": 0.3855,
+   "summary": "Stations are nodes in a graph convolutional recurrent network that forecasts pickups and returns. It guides rebalancing trucks in shared bike systems.",
+   "tags": [
+    "micromobility",
+    "graph neural network",
+    "demand prediction",
+    "spatio-temporal",
+    "fleet operations"
+   ],
+   "org": "Transportation Research",
+   "url": null,
+   "similarity": 0.323
+  },
+  {
+   "id": "pat-029",
+   "title": "Method for dynamic pricing in ride-hailing marketplaces",
+   "source": "patent",
+   "year": 2016,
+   "domain": "mobility",
+   "x": 0.2542,
+   "y": 0.3341,
+   "summary": "Supply and demand are forecast per city cell and prices adjust to balance wait times. Driver incentives are positioned to reposition supply ahead of predicted surges.",
+   "tags": [
+    "dynamic pricing",
+    "marketplace",
+    "forecasting",
+    "geospatial",
+    "incentives"
+   ],
+   "org": "RideGrid",
+   "url": null,
+   "similarity": 0.297
+  },
+  {
+   "id": "stu-060",
+   "title": "FarmLogs",
+   "source": "startup",
+   "year": 2012,
+   "domain": "agriculture",
+   "x": 0.3764,
+   "y": 0.5743,
+   "summary": "Farm management software that tracks field activity, rainfall and crop health from satellite imagery, with profit planning for row-crop farmers.",
+   "tags": [
+    "farm management",
+    "satellite imagery",
+    "crop health",
+    "saas",
+    "analytics"
+   ],
+   "org": "FarmLogs (Bushel)",
+   "url": null,
+   "similarity": 0.289
+  },
+  {
+   "id": "rep-023",
+   "title": "farmOS/farmOS",
+   "source": "repo",
+   "year": 2014,
+   "domain": "agriculture",
+   "x": 0.3745,
+   "y": 0.5895,
+   "summary": "A web-based farm management and record-keeping app for planning, logging field activities and tracking assets and sensors.",
+   "tags": [
+    "farm management",
+    "record keeping",
+    "iot sensors",
+    "open source",
+    "self-hosting"
+   ],
+   "org": "farmOS",
+   "url": "https://github.com/farmOS/farmOS",
+   "similarity": 0.288
+  },
+  {
+   "id": "pat-020",
+   "title": "Peer-to-peer solar energy trading platform using smart contracts",
+   "source": "patent",
+   "year": 2019,
+   "domain": "energy",
+   "x": 0.3088,
+   "y": 0.9307,
+   "summary": "Households with rooftop solar sell surplus to neighbours through a local marketplace. Smart meters verify delivery and smart contracts settle payments automatically.",
+   "tags": [
+    "peer-to-peer",
+    "marketplace",
+    "smart contracts",
+    "solar",
+    "smart meter"
+   ],
+   "org": "SunShare Networks",
+   "url": null,
+   "similarity": 0.286
+  },
+  {
+   "id": "stu-055",
+   "title": "Bird",
+   "source": "startup",
+   "year": 2017,
+   "domain": "mobility",
+   "x": 0.2138,
+   "y": 0.3971,
+   "summary": "Dockless shared e-scooters unlocked by app, with fleet operations for charging and rebalancing across cities.",
+   "tags": [
+    "micromobility",
+    "fleet operations",
+    "mobile app",
+    "pay-per-ride",
+    "iot"
+   ],
+   "org": "Bird Global",
+   "url": null,
+   "similarity": 0.251
+  }
+ ],
+ "source_breakdown": {
+  "patent": 7,
+  "paper": 4,
+  "startup": 11,
+  "repo": 3
+ },
+ "insights": {
+  "headline": "Original and wanted: worth building a prototype now.",
+  "summary": "Your idea scores 74 out of 100. The closest existing work is DeHaat (startup, 40% match), followed by NoBroker. Feasibility is the strongest dimension: this is buildable. The main area to work on is market demand (62/100).",
+  "strengths": [
+   "Nothing in the corpus is a close copy of this idea. (+9.1 to innovation score)",
+   "The nearest matches are only loosely related, so the space isn't crowded. (+2.6 to innovation score)",
+   "There's a clear line of sight to revenue. (+1.8 to innovation score)",
+   "The build stays within well-understood technology. (+1.2 to innovation score)"
+  ],
+  "risks": [
+   "Who the user is and what pain you solve isn't explicit yet. (\u22121.0 to innovation score)",
+   "The addressable market is relatively niche. (\u22120.7 to innovation score)",
+   "Most related work is older, so check the market hasn't moved on. (\u22120.5 to innovation score)",
+   "The description is vague; a sharper scope would raise confidence. (\u22120.4 to innovation score)"
+  ],
+  "missing_features": [
+   {
+    "feature": "Crop advisory",
+    "why": "Offered by DeHaat, one of your closest matches."
+   },
+   {
+    "feature": "Rural distribution",
+    "why": "Offered by DeHaat, one of your closest matches."
+   }
+  ],
+  "target_users": [
+   {
+    "segment": "Smallholder farmers",
+    "description": "Farmers with thin margins who need timely, local advice.",
+    "priority": "primary"
+   },
+   {
+    "segment": "Agronomists and FPOs",
+    "description": "Advisors and farmer groups serving many farms at once.",
+    "priority": "secondary"
+   },
+   {
+    "segment": "Agri input companies",
+    "description": "Seed, fertiliser and equipment firms who want reach and data.",
+    "priority": "secondary"
+   }
+  ],
+  "complexity": {
+   "level": "low",
+   "months_estimate": [
+    2,
+    4
+   ],
+   "team_size": "2\u20133 people (full-stack + designer)",
+   "rationale": "Estimated from the feasibility model. No unusually hard components were detected."
+  },
+  "tech_stack": [
+   {
+    "layer": "Web app",
+    "choices": [
+     "React + Vite or Next.js",
+     "Tailwind CSS"
+    ],
+    "note": "Fast to build, easy to demo, works on any laptop."
+   },
+   {
+    "layer": "API and business logic",
+    "choices": [
+     "Node.js (Express / NestJS)",
+     "or FastAPI"
+    ],
+    "note": "Handles auth, data and integrations."
+   },
+   {
+    "layer": "Database",
+    "choices": [
+     "PostgreSQL"
+    ],
+    "note": "Reliable relational store for users, records and audit trails."
+   },
+   {
+    "layer": "Hosting and ops",
+    "choices": [
+     "Docker",
+     "a managed cloud (Render / Railway / AWS)",
+     "GitHub Actions CI"
+    ],
+    "note": "Ship continuously from day one."
+   }
+  ],
+  "revenue_models": [
+   {
+    "model": "Marketplace commission",
+    "fit": 0.85,
+    "description": "Take a percentage of each transaction between the two sides."
+   },
+   {
+    "model": "Subscription (SaaS)",
+    "fit": 0.7,
+    "description": "Recurring monthly or annual fee per user, seat or location."
+   },
+   {
+    "model": "Freemium",
+    "fit": 0.6,
+    "description": "Free core product; paid tier unlocks advanced features or limits."
+   },
+   {
+    "model": "Usage-based pricing",
+    "fit": 0.55,
+    "description": "Charge per API call, analysis, scan or unit processed."
+   }
+  ],
+  "business_model_canvas": {
+   "key_partners": [
+    "Farmer producer organisations (FPOs)",
+    "Agri input companies",
+    "Agricultural universities / KVKs",
+    "State agriculture departments"
+   ],
+   "key_activities": [
+    "Product development and fast iteration with pilot users",
+    "Balancing supply and demand on both sides",
+    "Customer discovery and onboarding"
+   ],
+   "key_resources": [
+    "Product and engineering team",
+    "Domain expertise and advisors",
+    "Early pilot customers as references"
+   ],
+   "value_propositions": [
+    "Tractor share: solves the problem end to end for smallholder farmers",
+    "Saves time and money compared with manual or incumbent options",
+    "Decisions backed by data rather than guesswork"
+   ],
+   "customer_relationships": [
+    "Self-serve onboarding with in-app guidance",
+    "Community and feedback loop with early adopters",
+    "Dedicated success manager for institutional customers"
+   ],
+   "channels": [
+    "Village-level entrepreneurs",
+    "WhatsApp groups and local-language voice",
+    "Input dealers",
+    "Government schemes"
+   ],
+   "customer_segments": [
+    "Smallholder farmers",
+    "Agronomists and FPOs",
+    "Agri input companies"
+   ],
+   "cost_structure": [
+    "Engineering salaries",
+    "Cloud hosting and inference",
+    "Customer acquisition and partnerships",
+    "Compliance and legal"
+   ],
+   "revenue_streams": [
+    "Marketplace commission",
+    "Subscription (SaaS)",
+    "Freemium"
+   ]
+  },
+  "recommendations": [
+   {
+    "title": "Protect what's new",
+    "detail": "The closest work, DeHaat, is only a 40% match. Document your novel approach early (a technical write-up or provisional patent) before you publish or demo widely."
+   },
+   {
+    "title": "Validate demand with 15 conversations",
+    "detail": "Interview smallholder farmers this week. Ask how they solve the problem today, what it costs them, and whether they'd pre-order or join a pilot. Aim for 5 who commit."
+   },
+   {
+    "title": "Ship a narrow MVP in 6 weeks",
+    "detail": "Scope the smallest version that delivers the core outcome for one segment, then measure weekly active use and retention rather than sign-ups."
+   }
+  ]
+ },
+ "model_info": {
+  "embedder": "BAAI/bge-small-en-v1.5 (fastembed ONNX, 384-d)",
+  "vector_index": "FAISS IndexFlatIP (cosine, 214 vectors)",
+  "explainer": "template",
+  "weights": {
+   "originality": 0.4,
+   "feasibility": 0.3,
+   "market_demand": 0.3
+  },
+  "corpus_size": 214,
+  "latency_ms": 8
+ }
+}

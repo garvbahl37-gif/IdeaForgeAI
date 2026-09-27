@@ -1,0 +1,14 @@
+{
+  "name": "ideaforge-ai",
+  "private": true,
+  "description": "AI-powered innovation validation platform",
+  "scripts": {
+    "setup": "npm --prefix server install && npm --prefix frontend install && (createdb ideaforge 2>/dev/null || true) && cd ml && uv venv --python 3.12 .venv --allow-existing && uv pip install --python .venv/bin/python -r requirements.txt && .venv/bin/python train.py",
+    "dev": "concurrently -k -n ml,api,web -c blue,magenta,yellow \"./ml/run.sh\" \"npm --prefix server run dev\" \"npm --prefix frontend run dev\"",
+    "test": "npm --prefix server test && cd ml && .venv/bin/python -m pytest -q tests",
+    "build": "npm --prefix frontend run build"
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.5"
+  }
+}

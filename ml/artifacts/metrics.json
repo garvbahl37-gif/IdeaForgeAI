@@ -1,0 +1,25 @@
+{
+ "originality": {
+  "mae": 2.99,
+  "r2": 0.975,
+  "n_train": 2560,
+  "n_test": 640,
+  "model": "LightGBM regressor (400 trees, 24 leaves)"
+ },
+ "feasibility": {
+  "mae": 3.03,
+  "r2": 0.865,
+  "n_train": 2560,
+  "n_test": 640,
+  "model": "XGBoost regressor (450 trees, depth 5)"
+ },
+ "market_demand": {
+  "mae": 3.45,
+  "r2": 0.84,
+  "n_train": 2560,
+  "n_test": 640,
+  "model": "LightGBM regressor (400 trees, 24 leaves)"
+ },
+ "embedder": "BAAI/bge-small-en-v1.5 (fastembed ONNX, 384-d)",
+ "n_synthetic": 3200
+}

@@ -1,0 +1,3641 @@
+[
+ {
+  "id": "pat-001",
+  "title": "System and method for detecting plant diseases from leaf images using convolutional neural networks",
+  "source": "patent",
+  "year": 2019,
+  "org": "AgriVision Technologies",
+  "domain": "agriculture",
+  "summary": "A mobile capture pipeline photographs crop leaves in the field and classifies disease type and severity with a CNN running on-device. Results are geotagged and aggregated into regional outbreak heatmaps for agronomists.",
+  "tags": [
+   "computer vision",
+   "on-device inference",
+   "geotagging",
+   "disease detection",
+   "mobile app"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-002",
+  "title": "Precision irrigation controller using soil moisture sensor mesh and weather forecasts",
+  "source": "patent",
+  "year": 2017,
+  "org": "HydroSense Inc.",
+  "domain": "agriculture",
+  "summary": "Low-power soil probes form a LoRa mesh that reports volumetric water content. A controller combines readings with forecast evapotranspiration to schedule valve openings per irrigation zone.",
+  "tags": [
+   "iot sensors",
+   "lora",
+   "forecasting",
+   "automation",
+   "water saving"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-003",
+  "title": "Method for estimating crop yield from multispectral drone imagery",
+  "source": "patent",
+  "year": 2021,
+  "org": "SkyHarvest Analytics",
+  "domain": "agriculture",
+  "summary": "Drone-captured multispectral images are stitched and converted to vegetation indices, then a gradient boosted model predicts yield per hectare. Farmers receive variable-rate fertiliser prescriptions exported to tractor terminals.",
+  "tags": [
+   "drones",
+   "multispectral imaging",
+   "yield prediction",
+   "precision agriculture",
+   "gradient boosting"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-004",
+  "title": "Wearable device for continuous non-invasive glucose monitoring using optical spectroscopy",
+  "source": "patent",
+  "year": 2020,
+  "org": "Glucora Medical",
+  "domain": "health",
+  "summary": "A wrist-worn near-infrared spectrometer estimates interstitial glucose every five minutes without needles. A personalised calibration model adapts to skin tone and temperature, and alerts are pushed to a companion app.",
+  "tags": [
+   "wearable",
+   "optical sensing",
+   "personalisation",
+   "alerts",
+   "chronic disease"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-005",
+  "title": "System for remote patient monitoring with anomaly detection on vital sign streams",
+  "source": "patent",
+  "year": 2018,
+  "org": "CareStream Health Systems",
+  "domain": "health",
+  "summary": "Bluetooth medical devices stream heart rate, SpO2 and blood pressure to a cloud service that runs streaming anomaly detection. Clinicians get a triage dashboard ranking patients by deterioration risk.",
+  "tags": [
+   "remote monitoring",
+   "anomaly detection",
+   "clinician dashboard",
+   "bluetooth",
+   "hipaa compliance"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-006",
+  "title": "Method for triaging patient symptoms via conversational agent with clinical decision rules",
+  "source": "patent",
+  "year": 2019,
+  "org": "Symptra Ltd.",
+  "domain": "health",
+  "summary": "A chat interface asks adaptive follow-up questions and maps answers onto a Bayesian network of conditions. The system recommends a care level such as self-care, GP visit or emergency and hands off to telehealth.",
+  "tags": [
+   "chatbot",
+   "bayesian network",
+   "triage",
+   "telehealth",
+   "clinical rules"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-007",
+  "title": "Apparatus for automated medication dispensing with adherence tracking",
+  "source": "patent",
+  "year": 2016,
+  "org": "PillPoint Devices",
+  "domain": "health",
+  "summary": "A countertop dispenser releases scheduled doses and detects whether they were taken using weight sensing. Missed doses trigger caregiver notifications and adherence reports shared with pharmacists.",
+  "tags": [
+   "hardware",
+   "adherence tracking",
+   "caregiver alerts",
+   "scheduling",
+   "elderly care"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-008",
+  "title": "Adaptive learning system that sequences content using knowledge tracing",
+  "source": "patent",
+  "year": 2018,
+  "org": "Learnly Corp.",
+  "domain": "education",
+  "summary": "Student answers update a Bayesian knowledge tracing model estimating mastery per skill. The next exercise is selected to maximise expected learning gain while spacing review of weaker skills.",
+  "tags": [
+   "adaptive learning",
+   "knowledge tracing",
+   "spaced repetition",
+   "personalisation",
+   "analytics"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-009",
+  "title": "Method for automated grading of handwritten mathematics answers",
+  "source": "patent",
+  "year": 2022,
+  "org": "GradeScope Systems",
+  "domain": "education",
+  "summary": "Scanned answer sheets are segmented and handwriting is transcribed into LaTeX with a vision transformer. Symbolic equivalence checking awards partial credit and clusters similar mistakes for teacher feedback.",
+  "tags": [
+   "ocr",
+   "handwriting recognition",
+   "auto grading",
+   "symbolic math",
+   "teacher dashboard"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-010",
+  "title": "System for proctoring online examinations using gaze and audio analysis",
+  "source": "patent",
+  "year": 2020,
+  "org": "ExamGuard Inc.",
+  "domain": "education",
+  "summary": "Webcam gaze estimation and microphone audio classification flag suspicious behaviour during remote exams. Flags are time-stamped for human review rather than automatic penalties.",
+  "tags": [
+   "computer vision",
+   "audio classification",
+   "proctoring",
+   "privacy",
+   "review workflow"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-011",
+  "title": "Fraud detection method using graph neural networks over transaction networks",
+  "source": "patent",
+  "year": 2021,
+  "org": "SecurePay Labs",
+  "domain": "fintech",
+  "summary": "Accounts, devices and merchants form a heterogeneous graph; a GNN scores each new transaction's fraud probability in under 50 ms. Suspicious clusters are surfaced to analysts with explanation subgraphs.",
+  "tags": [
+   "graph neural network",
+   "fraud detection",
+   "real-time scoring",
+   "explainability",
+   "risk"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-012",
+  "title": "System for automated expense categorisation from receipt images",
+  "source": "patent",
+  "year": 2017,
+  "org": "Receipta Software",
+  "domain": "fintech",
+  "summary": "Receipts photographed by employees are parsed with OCR and a classifier assigns merchant, amount, tax and expense category. Policy rules flag out-of-policy spending before reimbursement.",
+  "tags": [
+   "ocr",
+   "expense management",
+   "classification",
+   "policy engine",
+   "mobile app"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-013",
+  "title": "Method for alternative credit scoring using mobile phone usage patterns",
+  "source": "patent",
+  "year": 2019,
+  "org": "Tala-like Credit Systems",
+  "domain": "fintech",
+  "summary": "With consent, anonymised phone metadata such as top-up regularity and app usage is converted into features for a credit model. It enables micro-loans for thin-file borrowers in emerging markets.",
+  "tags": [
+   "credit scoring",
+   "alternative data",
+   "micro-loans",
+   "financial inclusion",
+   "consent management"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-014",
+  "title": "Blockchain-based system for cross-border remittance settlement",
+  "source": "patent",
+  "year": 2018,
+  "org": "ChainRemit Ltd.",
+  "domain": "fintech",
+  "summary": "Remittances are tokenised as stablecoin transfers settled on a permissioned ledger, then paid out through local mobile-money partners. Fees and settlement time drop compared with correspondent banking.",
+  "tags": [
+   "blockchain",
+   "stablecoin",
+   "remittance",
+   "mobile money",
+   "settlement"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-015",
+  "title": "Method for estimating household carbon footprint from utility and transaction data",
+  "source": "patent",
+  "year": 2021,
+  "org": "CarbonLedger",
+  "domain": "climate",
+  "summary": "Utility bills and card transactions are mapped to emission factors to produce a monthly household footprint. The system proposes personalised reduction actions ranked by impact and cost.",
+  "tags": [
+   "carbon accounting",
+   "emission factors",
+   "personal finance data",
+   "recommendations",
+   "sustainability"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-016",
+  "title": "Satellite-based system for detecting methane leaks from oil and gas infrastructure",
+  "source": "patent",
+  "year": 2022,
+  "org": "OrbitalWatch",
+  "domain": "climate",
+  "summary": "Hyperspectral satellite imagery is processed with plume segmentation models to localise methane emissions. Operators receive alerts with estimated leak rates and coordinates.",
+  "tags": [
+   "satellite imagery",
+   "hyperspectral",
+   "segmentation",
+   "emissions monitoring",
+   "alerts"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-017",
+  "title": "Apparatus for direct air capture of carbon dioxide using solid sorbent modules",
+  "source": "patent",
+  "year": 2020,
+  "org": "AirLoop Carbon",
+  "domain": "climate",
+  "summary": "Modular contactors pass ambient air over amine-functionalised sorbents and release concentrated CO2 by low-temperature heating. Modules stack in shipping containers powered by renewable energy.",
+  "tags": [
+   "carbon capture",
+   "materials science",
+   "hardware",
+   "renewables",
+   "modular design"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-018",
+  "title": "Smart meter system for disaggregating appliance-level energy consumption",
+  "source": "patent",
+  "year": 2016,
+  "org": "WattWise Energy",
+  "domain": "energy",
+  "summary": "High-frequency current samples from a single meter are decomposed into individual appliance signatures with a sequence model. Homeowners see which devices drive their bill and get timing suggestions.",
+  "tags": [
+   "smart meter",
+   "energy disaggregation",
+   "sequence model",
+   "home energy",
+   "iot"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-019",
+  "title": "Method for optimising electric vehicle charging schedules on constrained grids",
+  "source": "patent",
+  "year": 2021,
+  "org": "GridFlex Systems",
+  "domain": "energy",
+  "summary": "Charging demand from depots and homes is forecast and scheduled with a mixed-integer optimiser to respect transformer limits. Drivers set departure times and the system minimises cost and peak load.",
+  "tags": [
+   "ev charging",
+   "optimisation",
+   "demand forecasting",
+   "grid",
+   "scheduling"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-020",
+  "title": "Peer-to-peer solar energy trading platform using smart contracts",
+  "source": "patent",
+  "year": 2019,
+  "org": "SunShare Networks",
+  "domain": "energy",
+  "summary": "Households with rooftop solar sell surplus to neighbours through a local marketplace. Smart meters verify delivery and smart contracts settle payments automatically.",
+  "tags": [
+   "peer-to-peer",
+   "marketplace",
+   "smart contracts",
+   "solar",
+   "smart meter"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-021",
+  "title": "Route optimisation method for last-mile delivery with dynamic time windows",
+  "source": "patent",
+  "year": 2018,
+  "org": "RouteRight Logistics",
+  "domain": "logistics",
+  "summary": "A vehicle routing solver re-plans delivery routes in real time as orders, traffic and customer availability change. Drivers receive turn-by-turn updates and customers get accurate arrival windows.",
+  "tags": [
+   "route optimisation",
+   "real-time",
+   "last-mile delivery",
+   "driver app",
+   "eta prediction"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-022",
+  "title": "Autonomous sidewalk delivery robot with remote teleoperation fallback",
+  "source": "patent",
+  "year": 2019,
+  "org": "Starship-like Robotics",
+  "domain": "logistics",
+  "summary": "Six-wheeled robots navigate sidewalks using lidar and cameras to deliver groceries within a few kilometres. When uncertain they request help from a remote operator.",
+  "tags": [
+   "robotics",
+   "autonomous navigation",
+   "lidar",
+   "teleoperation",
+   "last-mile delivery"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-023",
+  "title": "System for predicting warehouse inventory demand using sales and external signals",
+  "source": "patent",
+  "year": 2020,
+  "org": "StockSense AI",
+  "domain": "logistics",
+  "summary": "Point-of-sale data, promotions, weather and holidays feed a demand forecasting model per SKU and warehouse. Replenishment orders are generated automatically to reduce stock-outs.",
+  "tags": [
+   "demand forecasting",
+   "inventory",
+   "automation",
+   "external signals",
+   "supply chain"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-024",
+  "title": "Cold chain monitoring apparatus with tamper-evident temperature logging",
+  "source": "patent",
+  "year": 2017,
+  "org": "FrostTrack",
+  "domain": "logistics",
+  "summary": "Disposable Bluetooth tags log temperature inside vaccine and food shipments and sign readings cryptographically. Receivers verify the full history on arrival with a phone tap.",
+  "tags": [
+   "cold chain",
+   "iot sensors",
+   "tamper evidence",
+   "bluetooth",
+   "compliance"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-025",
+  "title": "Method for detecting phishing emails using transformer language models",
+  "source": "patent",
+  "year": 2021,
+  "org": "MailShield Security",
+  "domain": "security",
+  "summary": "Email body, headers and linked page content are embedded with a transformer and classified for phishing intent. Suspicious messages are quarantined with a plain-language explanation for users.",
+  "tags": [
+   "nlp",
+   "transformer",
+   "phishing detection",
+   "email security",
+   "explainability"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-026",
+  "title": "Behavioural biometrics authentication using typing and touch dynamics",
+  "source": "patent",
+  "year": 2018,
+  "org": "BioKey Inc.",
+  "domain": "security",
+  "summary": "Keystroke timing and touch pressure patterns build a continuous authentication profile on mobile devices. Anomalous sessions trigger step-up verification without interrupting normal use.",
+  "tags": [
+   "biometrics",
+   "continuous authentication",
+   "anomaly detection",
+   "mobile",
+   "fraud prevention"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-027",
+  "title": "System for automated vulnerability prioritisation using exploit prediction",
+  "source": "patent",
+  "year": 2022,
+  "org": "VulnRank",
+  "domain": "security",
+  "summary": "Scanner findings are enriched with asset criticality and an exploit-likelihood model trained on threat intel. Security teams get a ranked fix list instead of thousands of undifferentiated CVEs.",
+  "tags": [
+   "vulnerability management",
+   "risk scoring",
+   "threat intelligence",
+   "prioritisation",
+   "machine learning"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-028",
+  "title": "Driver drowsiness detection system using in-cabin camera and steering signals",
+  "source": "patent",
+  "year": 2019,
+  "org": "AlertDrive",
+  "domain": "mobility",
+  "summary": "An infrared cabin camera tracks eyelid closure and head pose while steering-angle variance is monitored. Fused signals trigger escalating audio and haptic warnings.",
+  "tags": [
+   "computer vision",
+   "sensor fusion",
+   "driver safety",
+   "automotive",
+   "alerts"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-029",
+  "title": "Method for dynamic pricing in ride-hailing marketplaces",
+  "source": "patent",
+  "year": 2016,
+  "org": "RideGrid",
+  "domain": "mobility",
+  "summary": "Supply and demand are forecast per city cell and prices adjust to balance wait times. Driver incentives are positioned to reposition supply ahead of predicted surges.",
+  "tags": [
+   "dynamic pricing",
+   "marketplace",
+   "forecasting",
+   "geospatial",
+   "incentives"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-030",
+  "title": "Micromobility fleet rebalancing using demand prediction",
+  "source": "patent",
+  "year": 2020,
+  "org": "ScootOps",
+  "domain": "mobility",
+  "summary": "E-scooter trips are modelled to predict pickup demand per zone and hour. Rebalancing crews get optimised routes to move and charge vehicles where they'll be used.",
+  "tags": [
+   "micromobility",
+   "demand prediction",
+   "fleet operations",
+   "route optimisation",
+   "iot"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-031",
+  "title": "Visual search system for retail products from smartphone photos",
+  "source": "patent",
+  "year": 2018,
+  "org": "SnapShop Tech",
+  "domain": "retail",
+  "summary": "Shoppers photograph an item and an image embedding model retrieves visually similar products from a catalogue. Results link to in-stock sizes and nearby stores.",
+  "tags": [
+   "visual search",
+   "image embeddings",
+   "e-commerce",
+   "catalogue",
+   "mobile app"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-032",
+  "title": "Cashierless checkout system using ceiling cameras and shelf weight sensors",
+  "source": "patent",
+  "year": 2019,
+  "org": "GrabGo Retail",
+  "domain": "retail",
+  "summary": "Overhead cameras track shoppers and shelf sensors detect item removal so customers can leave without scanning. Receipts are charged automatically to linked accounts.",
+  "tags": [
+   "computer vision",
+   "sensor fusion",
+   "cashierless",
+   "retail automation",
+   "payments"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-033",
+  "title": "Virtual try-on system rendering garments on user body models",
+  "source": "patent",
+  "year": 2021,
+  "org": "FitMirror",
+  "domain": "retail",
+  "summary": "A single photo estimates body shape and garments are draped with physics-based simulation. Size recommendations reduce returns for online fashion retailers.",
+  "tags": [
+   "augmented reality",
+   "3d body model",
+   "size recommendation",
+   "fashion",
+   "e-commerce"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-034",
+  "title": "Method for matching job candidates to roles using semantic skill graphs",
+  "source": "patent",
+  "year": 2020,
+  "org": "TalentGraph",
+  "domain": "hr-work",
+  "summary": "Resumes and job descriptions are parsed into a skills ontology and embedded for semantic matching. Recruiters see ranked candidates with skill-gap explanations.",
+  "tags": [
+   "semantic matching",
+   "resume parsing",
+   "skills ontology",
+   "recruiting",
+   "explainability"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-035",
+  "title": "System for detecting employee burnout risk from collaboration metadata",
+  "source": "patent",
+  "year": 2022,
+  "org": "PulseWork Analytics",
+  "domain": "hr-work",
+  "summary": "Aggregated calendar load, after-hours messaging and meeting fragmentation form team-level burnout indicators. Managers get anonymised trends and suggested workload interventions.",
+  "tags": [
+   "people analytics",
+   "wellbeing",
+   "privacy",
+   "dashboards",
+   "workplace"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-036",
+  "title": "Contract clause extraction and risk scoring using natural language processing",
+  "source": "patent",
+  "year": 2019,
+  "org": "ClauseIQ",
+  "domain": "legal",
+  "summary": "Uploaded contracts are segmented into clauses and classified by type, and deviations from a playbook are scored for risk. Lawyers review redline suggestions inside their word processor.",
+  "tags": [
+   "nlp",
+   "contract analysis",
+   "risk scoring",
+   "document ai",
+   "word plugin"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-037",
+  "title": "Method for predicting litigation outcomes from case law",
+  "source": "patent",
+  "year": 2021,
+  "org": "LexPredict",
+  "domain": "legal",
+  "summary": "Past judgments are embedded and features such as court, judge and claim type feed an outcome classifier. Firms estimate win probability and settlement ranges for new matters.",
+  "tags": [
+   "legal analytics",
+   "prediction",
+   "case law",
+   "embeddings",
+   "decision support"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-038",
+  "title": "Hearing aid with adaptive noise suppression using deep learning",
+  "source": "patent",
+  "year": 2020,
+  "org": "ClearSound Hearing",
+  "domain": "accessibility",
+  "summary": "A low-latency neural network on the hearing aid separates speech from background noise in real time. Users adjust focus direction from a phone app.",
+  "tags": [
+   "hearing assistance",
+   "speech enhancement",
+   "edge ai",
+   "wearable",
+   "real-time audio"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-039",
+  "title": "Navigation aid for visually impaired users using haptic wearable and obstacle detection",
+  "source": "patent",
+  "year": 2021,
+  "org": "PathSense",
+  "domain": "accessibility",
+  "summary": "A chest-mounted depth camera detects obstacles and a haptic belt signals direction and distance. GPS routing provides turn cues for outdoor navigation.",
+  "tags": [
+   "assistive technology",
+   "depth sensing",
+   "haptics",
+   "navigation",
+   "wearable"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-040",
+  "title": "Sign language recognition system translating gestures to text and speech",
+  "source": "patent",
+  "year": 2022,
+  "org": "SignBridge",
+  "domain": "accessibility",
+  "summary": "Hand and pose keypoints from a phone camera are classified by a temporal transformer into sign language glosses. Output is rendered as captions and synthesised speech.",
+  "tags": [
+   "sign language",
+   "pose estimation",
+   "transformer",
+   "translation",
+   "mobile app"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-041",
+  "title": "Automated video highlight generation for sports broadcasts",
+  "source": "patent",
+  "year": 2019,
+  "org": "ClipForge Media",
+  "domain": "media-creator",
+  "summary": "Audio excitement, scoreboard OCR and player tracking identify key moments in a live stream. Highlights are cut and captioned automatically for social channels.",
+  "tags": [
+   "video analysis",
+   "ocr",
+   "automation",
+   "sports",
+   "social distribution"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-042",
+  "title": "Method for detecting synthetic media and deepfakes using frequency artifacts",
+  "source": "patent",
+  "year": 2021,
+  "org": "TruthLens",
+  "domain": "media-creator",
+  "summary": "Frames are analysed in the frequency domain for generative artifacts and inconsistencies in facial landmarks. A confidence score and heatmap are returned via API to newsrooms.",
+  "tags": [
+   "deepfake detection",
+   "computer vision",
+   "api",
+   "trust and safety",
+   "forensics"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-043",
+  "title": "Smart home hub coordinating devices through local voice commands",
+  "source": "patent",
+  "year": 2017,
+  "org": "HomeCore Devices",
+  "domain": "iot-hardware",
+  "summary": "An offline speech recogniser on the hub controls lights, locks and thermostats without cloud round trips. Automations are defined by routines that trigger on sensor events.",
+  "tags": [
+   "smart home",
+   "voice control",
+   "offline-first",
+   "automation",
+   "privacy"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-044",
+  "title": "Predictive maintenance system for industrial machines using vibration sensors",
+  "source": "patent",
+  "year": 2018,
+  "org": "MachinaCare",
+  "domain": "iot-hardware",
+  "summary": "Accelerometers on motors stream vibration spectra to an edge gateway that detects bearing wear patterns. Maintenance tickets are raised before failure with estimated remaining useful life.",
+  "tags": [
+   "predictive maintenance",
+   "vibration analysis",
+   "edge computing",
+   "industrial iot",
+   "anomaly detection"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-045",
+  "title": "Method for designing protein binders using generative models",
+  "source": "patent",
+  "year": 2023,
+  "org": "FoldGen Bio",
+  "domain": "biotech",
+  "summary": "A diffusion model proposes protein backbones conditioned on a target epitope and sequences are designed to fold into them. Candidates are ranked by predicted binding affinity before lab synthesis.",
+  "tags": [
+   "generative models",
+   "protein design",
+   "drug discovery",
+   "diffusion",
+   "lab automation"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-046",
+  "title": "CRISPR guide RNA design system minimising off-target effects",
+  "source": "patent",
+  "year": 2019,
+  "org": "GuideWell Genomics",
+  "domain": "biotech",
+  "summary": "Candidate guide RNAs are scored for on-target efficiency and genome-wide off-target risk with a learned model. Researchers receive ranked guides with predicted cut sites.",
+  "tags": [
+   "genomics",
+   "crispr",
+   "scoring model",
+   "bioinformatics",
+   "research tool"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-047",
+  "title": "Citizen service request routing using natural language classification",
+  "source": "patent",
+  "year": 2020,
+  "org": "CivicFlow",
+  "domain": "govtech",
+  "summary": "Residents report issues such as potholes via chat or photos, and requests are classified and routed to the right municipal department. Status updates are pushed until resolution.",
+  "tags": [
+   "nlp",
+   "classification",
+   "citizen services",
+   "workflow",
+   "geotagging"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-048",
+  "title": "Dynamic travel itinerary generation from user preferences and constraints",
+  "source": "patent",
+  "year": 2021,
+  "org": "TripWeave",
+  "domain": "travel",
+  "summary": "Preferences, budget and opening hours are used to build day-by-day itineraries with a constraint solver. Plans re-optimise when flights are delayed or venues close.",
+  "tags": [
+   "itinerary planning",
+   "constraint solving",
+   "personalisation",
+   "real-time",
+   "travel"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-049",
+  "title": "Food waste tracking system for commercial kitchens using smart scales and cameras",
+  "source": "patent",
+  "year": 2019,
+  "org": "WasteLess Kitchens",
+  "domain": "food",
+  "summary": "Staff drop waste on a smart scale while a camera identifies the food type. Dashboards show waste cost by dish and shift, guiding purchasing and portion decisions.",
+  "tags": [
+   "computer vision",
+   "smart scale",
+   "food waste",
+   "analytics",
+   "restaurants"
+  ],
+  "url": null
+ },
+ {
+  "id": "pat-050",
+  "title": "Automated property valuation model using listing images and neighbourhood data",
+  "source": "patent",
+  "year": 2020,
+  "org": "ValuHome",
+  "domain": "real-estate",
+  "summary": "Listing photos are scored for condition and finish quality with a CNN and combined with comparable sales and amenities. The model outputs a valuation range with confidence.",
+  "tags": [
+   "valuation model",
+   "computer vision",
+   "geospatial",
+   "comparables",
+   "proptech"
+  ],
+  "url": null
+ },
+ {
+  "id": "pap-001",
+  "title": "Attention Is All You Need",
+  "source": "paper",
+  "year": 2017,
+  "org": "NeurIPS · Vaswani et al.",
+  "domain": "ai-ml",
+  "summary": "Introduces the Transformer, a sequence model built entirely on self-attention without recurrence. It set new machine translation records while training far faster than RNN-based models.",
+  "tags": [
+   "transformer",
+   "self-attention",
+   "machine translation",
+   "deep learning",
+   "nlp"
+  ],
+  "url": "https://arxiv.org/abs/1706.03762"
+ },
+ {
+  "id": "pap-002",
+  "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+  "source": "paper",
+  "year": 2018,
+  "org": "NAACL · Devlin et al.",
+  "domain": "ai-ml",
+  "summary": "Pre-trains a bidirectional Transformer with masked language modelling and next sentence prediction. Fine-tuning the same model achieves state-of-the-art results on many NLP benchmarks.",
+  "tags": [
+   "pretraining",
+   "transformer",
+   "nlp",
+   "transfer learning",
+   "language model"
+  ],
+  "url": "https://arxiv.org/abs/1810.04805"
+ },
+ {
+  "id": "pap-003",
+  "title": "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+  "source": "paper",
+  "year": 2019,
+  "org": "EMNLP · Reimers & Gurevych",
+  "domain": "ai-ml",
+  "summary": "Fine-tunes BERT in a siamese setup to produce sentence embeddings comparable with cosine similarity. Semantic search over large collections becomes orders of magnitude faster.",
+  "tags": [
+   "sentence embeddings",
+   "semantic search",
+   "siamese network",
+   "similarity",
+   "nlp"
+  ],
+  "url": "https://arxiv.org/abs/1908.10084"
+ },
+ {
+  "id": "pap-004",
+  "title": "Deep Residual Learning for Image Recognition",
+  "source": "paper",
+  "year": 2015,
+  "org": "CVPR · He et al.",
+  "domain": "ai-ml",
+  "summary": "Proposes residual connections that let very deep convolutional networks train reliably. ResNets won ImageNet 2015 and became the default vision backbone.",
+  "tags": [
+   "computer vision",
+   "cnn",
+   "residual networks",
+   "image classification",
+   "deep learning"
+  ],
+  "url": "https://arxiv.org/abs/1512.03385"
+ },
+ {
+  "id": "pap-005",
+  "title": "XGBoost: A Scalable Tree Boosting System",
+  "source": "paper",
+  "year": 2016,
+  "org": "KDD · Chen & Guestrin",
+  "domain": "ai-ml",
+  "summary": "Describes a scalable gradient tree boosting system with sparsity-aware split finding and cache-aware computation. It became a standard for tabular machine learning competitions.",
+  "tags": [
+   "gradient boosting",
+   "tabular data",
+   "scalability",
+   "machine learning",
+   "decision trees"
+  ],
+  "url": "https://arxiv.org/abs/1603.02754"
+ },
+ {
+  "id": "pap-006",
+  "title": "A Unified Approach to Interpreting Model Predictions",
+  "source": "paper",
+  "year": 2017,
+  "org": "NeurIPS · Lundberg & Lee",
+  "domain": "ai-ml",
+  "summary": "Presents SHAP, which attributes a prediction to input features using Shapley values from game theory. It unifies several explanation methods under consistent guarantees.",
+  "tags": [
+   "explainability",
+   "shapley values",
+   "interpretability",
+   "feature attribution",
+   "machine learning"
+  ],
+  "url": "https://arxiv.org/abs/1705.07874"
+ },
+ {
+  "id": "pap-007",
+  "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+  "source": "paper",
+  "year": 2020,
+  "org": "NeurIPS · Lewis et al.",
+  "domain": "ai-ml",
+  "summary": "Combines a dense retriever with a sequence-to-sequence generator so answers are grounded in retrieved documents. RAG improves factuality on open-domain question answering.",
+  "tags": [
+   "retrieval augmented generation",
+   "dense retrieval",
+   "question answering",
+   "language model",
+   "knowledge grounding"
+  ],
+  "url": "https://arxiv.org/abs/2005.11401"
+ },
+ {
+  "id": "pap-008",
+  "title": "Billion-scale similarity search with GPUs",
+  "source": "paper",
+  "year": 2017,
+  "org": "Johnson, Douze & Jégou",
+  "domain": "ai-ml",
+  "summary": "Describes GPU algorithms for k-nearest-neighbour search over billions of vectors, the basis of the FAISS library. Product quantisation keeps memory small while search stays fast.",
+  "tags": [
+   "vector search",
+   "nearest neighbour",
+   "gpu",
+   "product quantisation",
+   "similarity search"
+  ],
+  "url": "https://arxiv.org/abs/1702.08734"
+ },
+ {
+  "id": "pap-009",
+  "title": "Communication-Efficient Learning of Deep Networks from Decentralized Data",
+  "source": "paper",
+  "year": 2017,
+  "org": "AISTATS · McMahan et al.",
+  "domain": "ai-ml",
+  "summary": "Introduces federated averaging, training a shared model across phones while raw data stays on-device. It reduces communication rounds substantially versus naive approaches.",
+  "tags": [
+   "federated learning",
+   "privacy",
+   "on-device",
+   "distributed training",
+   "mobile"
+  ],
+  "url": "https://arxiv.org/abs/1602.05629"
+ },
+ {
+  "id": "pap-010",
+  "title": "Using Deep Learning for Image-Based Plant Disease Detection",
+  "source": "paper",
+  "year": 2016,
+  "org": "Frontiers in Plant Science · Mohanty, Hughes & Salathé",
+  "domain": "agriculture",
+  "summary": "Trains CNNs on 54,000 PlantVillage leaf images covering 14 crops and 26 diseases, reaching over 99% accuracy on held-out data. It argues smartphone-assisted diagnosis is feasible at global scale.",
+  "tags": [
+   "computer vision",
+   "plant disease",
+   "cnn",
+   "smartphone",
+   "dataset"
+  ],
+  "url": "https://doi.org/10.3389/fpls.2016.01419"
+ },
+ {
+  "id": "pap-011",
+  "title": "Deep learning for crop yield prediction using satellite and weather data",
+  "source": "paper",
+  "year": 2019,
+  "org": "Remote Sensing of Environment",
+  "domain": "agriculture",
+  "summary": "Combines multi-temporal satellite reflectance with weather sequences in a CNN-LSTM to forecast county-level yield months before harvest. It outperforms classic regression baselines.",
+  "tags": [
+   "yield prediction",
+   "satellite imagery",
+   "lstm",
+   "weather data",
+   "forecasting"
+  ],
+  "url": null
+ },
+ {
+  "id": "pap-012",
+  "title": "Livestock health monitoring with accelerometer collars and machine learning",
+  "source": "paper",
+  "year": 2020,
+  "org": "Computers and Electronics in Agriculture",
+  "domain": "agriculture",
+  "summary": "Neck-mounted accelerometers classify grazing, ruminating and lameness behaviours in dairy cattle. Early deviation from normal behaviour predicts illness days before clinical signs.",
+  "tags": [
+   "wearable",
+   "livestock",
+   "activity recognition",
+   "early warning",
+   "iot sensors"
+  ],
+  "url": null
+ },
+ {
+  "id": "pap-013",
+  "title": "U-Net: Convolutional Networks for Biomedical Image Segmentation",
+  "source": "paper",
+  "year": 2015,
+  "org": "MICCAI · Ronneberger et al.",
+  "domain": "health",
+  "summary": "Proposes an encoder-decoder architecture with skip connections that segments biomedical images from few training samples. It became the default for medical segmentation.",
+  "tags": [
+   "image segmentation",
+   "medical imaging",
+   "cnn",
+   "data augmentation",
+   "deep learning"
+  ],
+  "url": "https://arxiv.org/abs/1505.04597"
+ },
+ {
+  "id": "pap-014",
+  "title": "Dermatologist-level classification of skin cancer with deep neural networks",
+  "source": "paper",
+  "year": 2017,
+  "org": "Nature · Esteva et al.",
+  "domain": "health",
+  "summary": "A CNN trained on 129,450 clinical images classifies skin lesions at a level comparable to board-certified dermatologists. It suggests smartphone-based skin cancer screening.",
+  "tags": [
+   "medical imaging",
+   "cnn",
+   "skin cancer",
+   "diagnosis",
+   "smartphone"
+  ],
+  "url": "https://doi.org/10.1038/nature21056"
+ },
+ {
+  "id": "pap-015",
+  "title": "Detecting depression from smartphone sensor data: a passive sensing study",
+  "source": "paper",
+  "year": 2018,
+  "org": "JMIR mHealth",
+  "domain": "health",
+  "summary": "GPS mobility, phone usage and sleep proxies collected passively predict depressive symptom severity. It suggests continuous mental health monitoring without surveys.",
+  "tags": [
+   "mental health",
+   "passive sensing",
+   "smartphone",
+   "prediction",
+   "digital phenotyping"
+  ],
+  "url": null
+ },
+ {
+  "id": "pap-016",
+  "title": "Large language models encode clinical knowledge",
+  "source": "paper",
+  "year": 2023,
+  "org": "Nature · Singhal et al.",
+  "domain": "health",
+  "summary": "Introduces MultiMedQA and shows instruction-tuned LLMs approach clinician-level answers on medical exam questions. It highlights gaps in safety and reasoning that require evaluation.",
+  "tags": [
+   "large language models",
+   "medical qa",
+   "evaluation",
+   "clinical knowledge",
+   "safety"
+  ],
+  "url": "https://arxiv.org/abs/2212.13138"
+ },
+ {
+  "id": "pap-017",
+  "title": "Deep Knowledge Tracing",
+  "source": "paper",
+  "year": 2015,
+  "org": "NeurIPS · Piech et al.",
+  "domain": "education",
+  "summary": "Uses recurrent neural networks to model student knowledge over time from exercise interactions. It predicts future performance better than Bayesian knowledge tracing.",
+  "tags": [
+   "knowledge tracing",
+   "rnn",
+   "student modelling",
+   "adaptive learning",
+   "education data"
+  ],
+  "url": "https://arxiv.org/abs/1506.05908"
+ },
+ {
+  "id": "pap-018",
+  "title": "The effects of AI tutoring on student learning outcomes: a randomized controlled trial",
+  "source": "paper",
+  "year": 2024,
+  "org": "Education research consortium",
+  "domain": "education",
+  "summary": "Students using an LLM-based Socratic tutor for algebra homework gained more on post-tests than a control group. Gains were largest for students with low prior achievement.",
+  "tags": [
+   "ai tutor",
+   "large language models",
+   "randomized trial",
+   "math education",
+   "personalisation"
+  ],
+  "url": null
+ },
+ {
+  "id": "pap-019",
+  "title": "Automated essay scoring with transformer models and rubric alignment",
+  "source": "paper",
+  "year": 2021,
+  "org": "Educational Data Mining",
+  "domain": "education",
+  "summary": "Fine-tuned transformers score essays against multi-trait rubrics and generate trait-level feedback. Agreement with human raters matches inter-rater reliability.",
+  "tags": [
+   "auto grading",
+   "nlp",
+   "feedback generation",
+   "rubrics",
+   "transformer"
+  ],
+  "url": null
+ },
+ {
+  "id": "pap-020",
+  "title": "Gamification in education: a systematic mapping study",
+  "source": "paper",
+  "year": 2015,
+  "org": "Educational Technology & Society",
+  "domain": "education",
+  "summary": "Surveys studies applying points, badges and leaderboards to learning. Engagement improves in most studies, but effects on outcomes depend on design and context.",
+  "tags": [
+   "gamification",
+   "engagement",
+   "systematic review",
+   "motivation",
+   "learning design"
+  ],
+  "url": null
+ },
+ {
+  "id": "pap-021",
+  "title": "Machine learning for credit scoring: benchmarking gradient boosting and neural networks",
+  "source": "paper",
+  "year": 2020,
+  "org": "European Journal of Operational Research",
+  "domain": "fintech",
+  "summary": "Compares logistic regression, gradient boosting and deep networks across public credit datasets. Gradient boosted trees give the best accuracy-interpretability trade-off.",
+  "tags": [
+   "credit scoring",
+   "gradient boosting",
+   "benchmark",
+   "risk modelling",
+   "interpretability"
+  ],
+  "url": null
+ },
+ {
+  "id": "pap-022",
+  "title": "Bitcoin: A Peer-to-Peer Electronic Cash System",
+  "source": "paper",
+  "year": 2008,
+  "org": "Satoshi Nakamoto",
+  "domain": "fintech",
+  "summary": "Proposes a peer-to-peer electronic cash system that prevents double-spending with a proof-of-work blockchain. No trusted financial intermediary is required.",
+  "tags": [
+   "blockchain",
+   "cryptocurrency",
+   "proof of work",
+   "peer-to-peer",
+   "decentralisation"
+  ],
+  "url": "https://bitcoin.org/bitcoin.pdf"
+ },
+ {
+  "id": "pap-023",
+  "title": "Detecting financial fraud with graph neural networks: a survey",
+  "source": "paper",
+  "year": 2022,
+  "org": "ACM Computing Surveys",
+  "domain": "fintech",
+  "summary": "Reviews GNN methods for credit card, insurance and money-laundering detection. It catalogues datasets, heterogeneous graph designs and challenges such as class imbalance.",
+  "tags": [
+   "graph neural network",
+   "fraud detection",
+   "survey",
+   "anti money laundering",
+   "imbalanced data"
+  ],
+  "url": null
+ },
+ {
+  "id": "pap-024",
+  "title": "Tackling Climate Change with Machine Learning",
+  "source": "paper",
+  "year": 2019,
+  "org": "Rolnick et al.",
+  "domain": "climate",
+  "summary": "Maps high-impact problems where machine learning can reduce emissions or aid adaptation, from grids and buildings to agriculture and climate modelling.",
+  "tags": [
+   "climate",
+   "machine learning",
+   "survey",
+   "energy",
+   "adaptation"
+  ],
+  "url": "https://arxiv.org/abs/1906.05433"
+ },
+ {
+  "id": "pap-025",
+  "title": "Estimating consumer carbon footprints from purchase data",
+  "source": "paper",
+  "year": 2021,
+  "org": "Nature Sustainability",
+  "domain": "climate",
+  "summary": "Links household spending records to environmentally-extended input-output emission factors. Footprints estimated from transactions correlate strongly with survey-based methods.",
+  "tags": [
+   "carbon accounting",
+   "consumer behaviour",
+   "emission factors",
+   "transaction data",
+   "sustainability"
+  ],
+  "url": null
+ },
+ {
+  "id": "pap-026",
+  "title": "Wildfire spread prediction using deep learning on satellite and weather data",
+  "source": "paper",
+  "year": 2022,
+  "org": "IEEE TGRS",
+  "domain": "climate",
+  "summary": "A convolutional LSTM predicts next-day fire perimeter from satellite fire detections, fuel and wind fields. It helps allocate firefighting resources.",
+  "tags": [
+   "wildfire",
+   "satellite imagery",
+   "convlstm",
+   "forecasting",
+   "disaster response"
+  ],
+  "url": null
+ },
+ {
+  "id": "pap-027",
+  "title": "Non-intrusive load monitoring with deep neural networks",
+  "source": "paper",
+  "year": 2015,
+  "org": "BuildSys · Kelly & Knottenbelt",
+  "domain": "energy",
+  "summary": "Applies denoising autoencoders and LSTMs to disaggregate household electricity into appliances from a single meter. It outperforms combinatorial optimisation baselines.",
+  "tags": [
+   "energy disaggregation",
+   "smart meter",
+   "lstm",
+   "autoencoder",
+   "home energy"
+  ],
+  "url": "https://arxiv.org/abs/1507.06594"
+ },
+ {
+  "id": "pap-028",
+  "title": "Short-term solar power forecasting with sky images and deep learning",
+  "source": "paper",
+  "year": 2020,
+  "org": "Solar Energy",
+  "domain": "energy",
+  "summary": "Ground-based sky camera images and past output feed a CNN to forecast photovoltaic generation 15 minutes ahead, reducing ramp-event errors for grid operators.",
+  "tags": [
+   "solar forecasting",
+   "computer vision",
+   "grid",
+   "renewables",
+   "time series"
+  ],
+  "url": null
+ },
+ {
+  "id": "pap-029",
+  "title": "Vehicle routing with time windows: a deep reinforcement learning approach",
+  "source": "paper",
+  "year": 2021,
+  "org": "Transportation Research Part C",
+  "domain": "logistics",
+  "summary": "An attention-based policy trained with reinforcement learning constructs delivery routes that respect customer time windows, approaching classical solvers at a fraction of the runtime.",
+  "tags": [
+   "route optimisation",
+   "reinforcement learning",
+   "attention",
+   "last-mile delivery",
+   "time windows"
+  ],
+  "url": null
+ },
+ {
+  "id": "pap-030",
+  "title": "Demand forecasting in supply chains with temporal fusion transformers",
+  "source": "paper",
+  "year": 2021,
+  "org": "International Journal of Forecasting · Lim et al.",
+  "domain": "logistics",
+  "summary": "Temporal Fusion Transformers combine static metadata, known future inputs and observed history for interpretable multi-horizon forecasts. Retail demand accuracy improves over DeepAR.",
+  "tags": [
+   "demand forecasting",
+   "transformer",
+   "time series",
+   "interpretability",
+   "retail"
+  ],
+  "url": "https://arxiv.org/abs/1912.09363"
+ },
+ {
+  "id": "pap-031",
+  "title": "Machine learning for phishing website detection: a comparative study",
+  "source": "paper",
+  "year": 2019,
+  "org": "Computers & Security",
+  "domain": "security",
+  "summary": "Evaluates URL, HTML and visual features with random forests and deep models for phishing site detection. Hybrid feature sets give the most robust accuracy.",
+  "tags": [
+   "phishing detection",
+   "url features",
+   "random forest",
+   "web security",
+   "comparison"
+  ],
+  "url": null
+ },
+ {
+  "id": "pap-032",
+  "title": "Deep learning for network intrusion detection: a review",
+  "source": "paper",
+  "year": 2020,
+  "org": "IEEE Access",
+  "domain": "security",
+  "summary": "Surveys autoencoders, CNNs and RNNs for detecting attacks in network traffic and reviews benchmark datasets. It notes that concept drift and realistic evaluation remain open issues.",
+  "tags": [
+   "intrusion detection",
+   "anomaly detection",
+   "network security",
+   "survey",
+   "deep learning"
+  ],
+  "url": null
+ },
+ {
+  "id": "pap-033",
+  "title": "End to End Learning for Self-Driving Cars",
+  "source": "paper",
+  "year": 2016,
+  "org": "NVIDIA · Bojarski et al.",
+  "domain": "mobility",
+  "summary": "Trains a CNN to map raw front-camera pixels directly to steering commands. With limited training data the car learns to drive on roads and highways.",
+  "tags": [
+   "autonomous driving",
+   "cnn",
+   "end-to-end learning",
+   "computer vision",
+   "robotics"
+  ],
+  "url": "https://arxiv.org/abs/1604.07316"
+ },
+ {
+  "id": "pap-034",
+  "title": "Predicting bike-sharing demand with spatio-temporal graph networks",
+  "source": "paper",
+  "year": 2020,
+  "org": "Transportation Research",
+  "domain": "mobility",
+  "summary": "Stations are nodes in a graph convolutional recurrent network that forecasts pickups and returns. It guides rebalancing trucks in shared bike systems.",
+  "tags": [
+   "micromobility",
+   "graph neural network",
+   "demand prediction",
+   "spatio-temporal",
+   "fleet operations"
+  ],
+  "url": null
+ },
+ {
+  "id": "pap-035",
+  "title": "Deep Neural Networks for YouTube Recommendations",
+  "source": "paper",
+  "year": 2016,
+  "org": "RecSys · Covington et al.",
+  "domain": "retail",
+  "summary": "Describes a two-stage candidate generation and ranking architecture for recommendations at massive scale. It became a template for industrial recommender systems.",
+  "tags": [
+   "recommender systems",
+   "deep learning",
+   "ranking",
+   "personalisation",
+   "scalability"
+  ],
+  "url": "https://doi.org/10.1145/2959100.2959190"
+ },
+ {
+  "id": "pap-036",
+  "title": "Dynamic pricing in e-commerce with contextual bandits",
+  "source": "paper",
+  "year": 2019,
+  "org": "Management Science",
+  "domain": "retail",
+  "summary": "Contextual bandit algorithms learn price-demand curves online while balancing exploration and revenue. Field experiments show revenue lifts over static pricing.",
+  "tags": [
+   "dynamic pricing",
+   "contextual bandits",
+   "e-commerce",
+   "experimentation",
+   "revenue"
+  ],
+  "url": null
+ },
+ {
+  "id": "pap-037",
+  "title": "Algorithmic bias in resume screening: evidence from audit studies",
+  "source": "paper",
+  "year": 2021,
+  "org": "ACM FAccT",
+  "domain": "hr-work",
+  "summary": "Audits automated resume screeners and finds disparities linked to gendered language and school names. It proposes debiasing and transparency requirements.",
+  "tags": [
+   "fairness",
+   "resume screening",
+   "algorithmic bias",
+   "recruiting",
+   "audit"
+  ],
+  "url": null
+ },
+ {
+  "id": "pap-038",
+  "title": "Remote work and productivity: evidence from a natural experiment",
+  "source": "paper",
+  "year": 2022,
+  "org": "Quarterly Journal of Economics",
+  "domain": "hr-work",
+  "summary": "Studies a firm that moved to remote work and measures productivity, collaboration and promotion effects. Individual productivity held while cross-team collaboration fell.",
+  "tags": [
+   "remote work",
+   "productivity",
+   "collaboration",
+   "economics",
+   "workplace"
+  ],
+  "url": null
+ },
+ {
+  "id": "pap-039",
+  "title": "LEGAL-BERT: The Muppets straight out of Law School",
+  "source": "paper",
+  "year": 2020,
+  "org": "Findings of EMNLP · Chalkidis et al.",
+  "domain": "legal",
+  "summary": "Pre-trains BERT variants on legislation, court cases and contracts. Domain pre-training improves legal text classification and entity recognition.",
+  "tags": [
+   "legal nlp",
+   "pretraining",
+   "contract analysis",
+   "bert",
+   "domain adaptation"
+  ],
+  "url": "https://arxiv.org/abs/2010.02559"
+ },
+ {
+  "id": "pap-040",
+  "title": "Robust Speech Recognition via Large-Scale Weak Supervision",
+  "source": "paper",
+  "year": 2022,
+  "org": "OpenAI · Radford et al.",
+  "domain": "media-creator",
+  "summary": "Trains the Whisper speech model on 680,000 hours of multilingual audio. It transcribes and translates robustly across accents and noisy conditions without fine-tuning.",
+  "tags": [
+   "speech recognition",
+   "multilingual",
+   "weak supervision",
+   "transcription",
+   "audio"
+  ],
+  "url": "https://arxiv.org/abs/2212.04356"
+ },
+ {
+  "id": "pap-041",
+  "title": "High-Resolution Image Synthesis with Latent Diffusion Models",
+  "source": "paper",
+  "year": 2022,
+  "org": "CVPR · Rombach et al.",
+  "domain": "media-creator",
+  "summary": "Runs diffusion in a compressed latent space, making high-resolution text-to-image generation efficient. It underlies Stable Diffusion.",
+  "tags": [
+   "diffusion",
+   "image generation",
+   "text-to-image",
+   "generative models",
+   "creative tools"
+  ],
+  "url": "https://arxiv.org/abs/2112.10752"
+ },
+ {
+  "id": "pap-042",
+  "title": "Understanding misinformation spread on social networks",
+  "source": "paper",
+  "year": 2018,
+  "org": "Science · Vosoughi, Roy & Aral",
+  "domain": "social-community",
+  "summary": "Analyses rumour cascades on Twitter and finds false news spreads farther and faster than true news, driven by humans rather than bots.",
+  "tags": [
+   "misinformation",
+   "social networks",
+   "virality",
+   "trust and safety",
+   "network analysis"
+  ],
+  "url": "https://doi.org/10.1126/science.aap9559"
+ },
+ {
+  "id": "pap-043",
+  "title": "Designing online communities for mental health peer support",
+  "source": "paper",
+  "year": 2021,
+  "org": "CHI",
+  "domain": "social-community",
+  "summary": "Interviews moderators and members of peer-support forums to derive design principles for safety, anonymity and moderation at scale.",
+  "tags": [
+   "peer support",
+   "online community",
+   "moderation",
+   "mental health",
+   "hci"
+  ],
+  "url": null
+ },
+ {
+  "id": "pap-044",
+  "title": "TinyML: machine learning on ultra-low-power microcontrollers",
+  "source": "paper",
+  "year": 2020,
+  "org": "IEEE Micro",
+  "domain": "iot-hardware",
+  "summary": "Reviews techniques such as quantisation and pruning that run neural networks on microcontrollers drawing milliwatts, enabling always-on sensing.",
+  "tags": [
+   "tinyml",
+   "edge ai",
+   "microcontrollers",
+   "quantisation",
+   "low power"
+  ],
+  "url": null
+ },
+ {
+  "id": "pap-045",
+  "title": "Highly accurate protein structure prediction with AlphaFold",
+  "source": "paper",
+  "year": 2021,
+  "org": "Nature · Jumper et al.",
+  "domain": "biotech",
+  "summary": "Predicts 3D protein structures from amino-acid sequences with atomic accuracy using attention-based networks and evolutionary information.",
+  "tags": [
+   "protein structure",
+   "deep learning",
+   "attention",
+   "drug discovery",
+   "bioinformatics"
+  ],
+  "url": "https://doi.org/10.1038/s41586-021-03819-2"
+ },
+ {
+  "id": "pap-046",
+  "title": "Smartphone-based assistive technology for visually impaired people: a review",
+  "source": "paper",
+  "year": 2020,
+  "org": "Assistive Technology",
+  "domain": "accessibility",
+  "summary": "Reviews apps for object recognition, text reading and navigation for blind and low-vision users. It identifies latency, reliability and privacy gaps.",
+  "tags": [
+   "assistive technology",
+   "visually impaired",
+   "object recognition",
+   "ocr",
+   "navigation"
+  ],
+  "url": null
+ },
+ {
+  "id": "pap-047",
+  "title": "Real-time captioning for deaf and hard of hearing students in classrooms",
+  "source": "paper",
+  "year": 2019,
+  "org": "ASSETS",
+  "domain": "accessibility",
+  "summary": "Compares automatic speech recognition and human captioners in lectures. ASR latency is acceptable but errors on technical vocabulary hurt comprehension.",
+  "tags": [
+   "captioning",
+   "speech recognition",
+   "education",
+   "deaf and hard of hearing",
+   "accessibility"
+  ],
+  "url": null
+ },
+ {
+  "id": "pap-048",
+  "title": "Open government data and civic technology adoption",
+  "source": "paper",
+  "year": 2018,
+  "org": "Government Information Quarterly",
+  "domain": "govtech",
+  "summary": "Studies how cities publishing open data leads to civic apps for transit, permits and budgets, and which conditions sustain adoption.",
+  "tags": [
+   "open data",
+   "civic tech",
+   "government",
+   "transparency",
+   "adoption"
+  ],
+  "url": null
+ },
+ {
+  "id": "pap-049",
+  "title": "Food recognition and calorie estimation from meal photos",
+  "source": "paper",
+  "year": 2020,
+  "org": "IEEE Transactions on Multimedia",
+  "domain": "food",
+  "summary": "Segments dishes in meal photos, recognises food categories and estimates portion volume to predict calories. It supports diet logging without manual entry.",
+  "tags": [
+   "food recognition",
+   "computer vision",
+   "nutrition",
+   "calorie estimation",
+   "mobile app"
+  ],
+  "url": null
+ },
+ {
+  "id": "pap-050",
+  "title": "Procedural content generation via machine learning",
+  "source": "paper",
+  "year": 2018,
+  "org": "IEEE Transactions on Games · Summerville et al.",
+  "domain": "gaming",
+  "summary": "Surveys using ML models trained on existing game content to generate levels, maps and quests, and discusses evaluation of generated content.",
+  "tags": [
+   "procedural generation",
+   "games",
+   "generative models",
+   "level design",
+   "survey"
+  ],
+  "url": "https://arxiv.org/abs/1702.00539"
+ },
+ {
+  "id": "stu-001",
+  "title": "Duolingo",
+  "source": "startup",
+  "year": 2011,
+  "org": "Duolingo Inc.",
+  "domain": "education",
+  "summary": "A gamified language-learning app with bite-sized lessons, streaks, leagues and an adaptive practice engine. It uses machine learning to predict which words a learner is about to forget.",
+  "tags": [
+   "gamification",
+   "language learning",
+   "spaced repetition",
+   "mobile app",
+   "freemium",
+   "adaptive learning"
+  ],
+  "url": "https://www.duolingo.com"
+ },
+ {
+  "id": "stu-002",
+  "title": "Khanmigo by Khan Academy",
+  "source": "startup",
+  "year": 2023,
+  "org": "Khan Academy",
+  "domain": "education",
+  "summary": "An AI tutor built on large language models that guides students with Socratic questions instead of giving answers. Teachers get lesson-planning help and visibility into student conversations.",
+  "tags": [
+   "ai tutor",
+   "large language models",
+   "socratic questioning",
+   "teacher tools",
+   "nonprofit"
+  ],
+  "url": "https://www.khanmigo.ai"
+ },
+ {
+  "id": "stu-003",
+  "title": "Photomath",
+  "source": "startup",
+  "year": 2014,
+  "org": "Photomath (Google)",
+  "domain": "education",
+  "summary": "Students point their phone camera at a maths problem and get step-by-step solutions. Handwriting recognition and a symbolic solver cover arithmetic through calculus.",
+  "tags": [
+   "ocr",
+   "handwriting recognition",
+   "step-by-step solutions",
+   "mobile app",
+   "freemium"
+  ],
+  "url": "https://photomath.com"
+ },
+ {
+  "id": "stu-004",
+  "title": "Quizlet",
+  "source": "startup",
+  "year": 2005,
+  "org": "Quizlet Inc.",
+  "domain": "education",
+  "summary": "A study platform where students create and share flashcard sets and practise with games and adaptive learn modes. AI features generate study sets from notes.",
+  "tags": [
+   "flashcards",
+   "spaced repetition",
+   "user generated content",
+   "gamification",
+   "freemium"
+  ],
+  "url": "https://quizlet.com"
+ },
+ {
+  "id": "stu-005",
+  "title": "Byju's",
+  "source": "startup",
+  "year": 2011,
+  "org": "Think & Learn Pvt Ltd",
+  "domain": "education",
+  "summary": "An Indian edtech platform offering video lessons, practice tests and live classes for school and exam preparation, with personalised learning journeys.",
+  "tags": [
+   "video lessons",
+   "exam preparation",
+   "personalisation",
+   "subscription",
+   "live classes"
+  ],
+  "url": "https://byjus.com"
+ },
+ {
+  "id": "stu-006",
+  "title": "Gradescope",
+  "source": "startup",
+  "year": 2014,
+  "org": "Turnitin",
+  "domain": "education",
+  "summary": "Instructors grade paper and online assignments faster by grouping similar answers and applying rubrics once. AI-assisted grouping handles handwritten work.",
+  "tags": [
+   "auto grading",
+   "rubrics",
+   "handwriting recognition",
+   "teacher tools",
+   "saas"
+  ],
+  "url": "https://www.gradescope.com"
+ },
+ {
+  "id": "stu-007",
+  "title": "Headspace",
+  "source": "startup",
+  "year": 2010,
+  "org": "Headspace Health",
+  "domain": "health",
+  "summary": "A meditation and mindfulness app with guided sessions, sleep content and focus music. It offers a subscription for consumers and wellbeing programs for employers.",
+  "tags": [
+   "mental health",
+   "meditation",
+   "subscription",
+   "content library",
+   "b2b2c"
+  ],
+  "url": "https://www.headspace.com"
+ },
+ {
+  "id": "stu-008",
+  "title": "Wysa",
+  "source": "startup",
+  "year": 2016,
+  "org": "Touchkin",
+  "domain": "health",
+  "summary": "An AI chatbot for mental health that uses cognitive behavioural therapy techniques, with optional escalation to human coaches. It's sold to employers and health systems.",
+  "tags": [
+   "chatbot",
+   "mental health",
+   "cbt",
+   "human escalation",
+   "b2b"
+  ],
+  "url": "https://www.wysa.com"
+ },
+ {
+  "id": "stu-009",
+  "title": "Babylon Health",
+  "source": "startup",
+  "year": 2013,
+  "org": "Babylon Healthcare",
+  "domain": "health",
+  "summary": "A digital-first healthcare provider combining an AI symptom checker with video GP consultations. It collapsed in 2023 after struggling with value-based care economics.",
+  "tags": [
+   "symptom checker",
+   "telehealth",
+   "chatbot",
+   "value-based care",
+   "primary care"
+  ],
+  "url": null
+ },
+ {
+  "id": "stu-010",
+  "title": "Zipline",
+  "source": "startup",
+  "year": 2014,
+  "org": "Zipline International",
+  "domain": "health",
+  "summary": "Operates autonomous fixed-wing drones that deliver blood, vaccines and medical supplies to clinics, starting in Rwanda. Newer systems deliver to homes.",
+  "tags": [
+   "drones",
+   "medical logistics",
+   "autonomous delivery",
+   "hardware",
+   "emerging markets"
+  ],
+  "url": "https://www.flyzipline.com"
+ },
+ {
+  "id": "stu-011",
+  "title": "Livongo",
+  "source": "startup",
+  "year": 2014,
+  "org": "Livongo (Teladoc)",
+  "domain": "health",
+  "summary": "A connected glucose meter with coaching helps people with diabetes manage blood sugar. Data-driven nudges and coaches intervene when readings drift.",
+  "tags": [
+   "chronic disease",
+   "connected devices",
+   "coaching",
+   "remote monitoring",
+   "b2b"
+  ],
+  "url": null
+ },
+ {
+  "id": "stu-012",
+  "title": "SkinVision",
+  "source": "startup",
+  "year": 2012,
+  "org": "SkinVision BV",
+  "domain": "health",
+  "summary": "A smartphone app that assesses photos of skin spots for skin cancer risk using an AI model, advising users when to see a doctor.",
+  "tags": [
+   "medical imaging",
+   "computer vision",
+   "skin cancer",
+   "mobile app",
+   "risk assessment"
+  ],
+  "url": "https://www.skinvision.com"
+ },
+ {
+  "id": "stu-013",
+  "title": "Stripe",
+  "source": "startup",
+  "year": 2010,
+  "org": "Stripe Inc.",
+  "domain": "fintech",
+  "summary": "Developer-first payments infrastructure: APIs to accept payments, manage subscriptions and run marketplaces. Radar applies machine learning to fraud prevention.",
+  "tags": [
+   "payments api",
+   "developer experience",
+   "subscriptions",
+   "fraud detection",
+   "usage-based pricing"
+  ],
+  "url": "https://stripe.com"
+ },
+ {
+  "id": "stu-014",
+  "title": "Plaid",
+  "source": "startup",
+  "year": 2013,
+  "org": "Plaid Inc.",
+  "domain": "fintech",
+  "summary": "An API that lets apps securely connect to users' bank accounts to verify identity, check balances and pull transactions. It underpins many fintech apps.",
+  "tags": [
+   "open banking",
+   "api",
+   "bank connections",
+   "identity verification",
+   "usage-based pricing"
+  ],
+  "url": "https://plaid.com"
+ },
+ {
+  "id": "stu-015",
+  "title": "Tala",
+  "source": "startup",
+  "year": 2011,
+  "org": "Tala",
+  "domain": "fintech",
+  "summary": "Provides instant micro-loans in emerging markets using smartphone data to score creditworthiness of people without formal credit histories.",
+  "tags": [
+   "micro-loans",
+   "alternative data",
+   "credit scoring",
+   "financial inclusion",
+   "mobile app"
+  ],
+  "url": "https://tala.co"
+ },
+ {
+  "id": "stu-016",
+  "title": "Expensify",
+  "source": "startup",
+  "year": 2008,
+  "org": "Expensify Inc.",
+  "domain": "fintech",
+  "summary": "Expense management with SmartScan receipt OCR, automatic categorisation, approval workflows and corporate cards for businesses.",
+  "tags": [
+   "expense management",
+   "ocr",
+   "approval workflow",
+   "corporate cards",
+   "saas"
+  ],
+  "url": "https://www.expensify.com"
+ },
+ {
+  "id": "stu-017",
+  "title": "Wise",
+  "source": "startup",
+  "year": 2011,
+  "org": "Wise plc",
+  "domain": "fintech",
+  "summary": "Low-cost international money transfers using local bank accounts on both sides so money rarely crosses borders. It shows the real exchange rate and upfront fees.",
+  "tags": [
+   "remittance",
+   "fx",
+   "transparent pricing",
+   "multi-currency account",
+   "mobile app"
+  ],
+  "url": "https://wise.com"
+ },
+ {
+  "id": "stu-018",
+  "title": "YNAB (You Need A Budget)",
+  "source": "startup",
+  "year": 2004,
+  "org": "YNAB LLC",
+  "domain": "fintech",
+  "summary": "A zero-based budgeting app that syncs bank transactions and teaches users to give every dollar a job. Workshops and education drive retention.",
+  "tags": [
+   "budgeting",
+   "personal finance",
+   "bank sync",
+   "subscription",
+   "education content"
+  ],
+  "url": "https://www.ynab.com"
+ },
+ {
+  "id": "stu-019",
+  "title": "Too Good To Go",
+  "source": "startup",
+  "year": 2016,
+  "org": "Too Good To Go ApS",
+  "domain": "food",
+  "summary": "A marketplace app where restaurants and grocers sell surplus food in discounted surprise bags before closing, reducing food waste.",
+  "tags": [
+   "marketplace",
+   "food waste",
+   "mobile app",
+   "commission model",
+   "sustainability"
+  ],
+  "url": "https://www.toogoodtogo.com"
+ },
+ {
+  "id": "stu-020",
+  "title": "Winnow",
+  "source": "startup",
+  "year": 2013,
+  "org": "Winnow Solutions",
+  "domain": "food",
+  "summary": "AI-powered food waste tracking for commercial kitchens using cameras above bins to identify discarded food and measure its cost.",
+  "tags": [
+   "computer vision",
+   "food waste",
+   "analytics",
+   "restaurants",
+   "saas"
+  ],
+  "url": "https://www.winnowsolutions.com"
+ },
+ {
+  "id": "stu-021",
+  "title": "Yuka",
+  "source": "startup",
+  "year": 2017,
+  "org": "Yuka SAS",
+  "domain": "food",
+  "summary": "Scan food and cosmetic barcodes to get a health score and healthier alternatives, based on nutrition, additives and organic status.",
+  "tags": [
+   "barcode scanning",
+   "health score",
+   "recommendations",
+   "freemium",
+   "consumer app"
+  ],
+  "url": "https://yuka.io"
+ },
+ {
+  "id": "stu-022",
+  "title": "Watershed",
+  "source": "startup",
+  "year": 2019,
+  "org": "Watershed Technology",
+  "domain": "climate",
+  "summary": "An enterprise carbon accounting platform that measures emissions across operations and supply chains, sets targets and buys verified removals.",
+  "tags": [
+   "carbon accounting",
+   "enterprise saas",
+   "supply chain emissions",
+   "reporting",
+   "carbon removal"
+  ],
+  "url": "https://watershed.com"
+ },
+ {
+  "id": "stu-023",
+  "title": "Joro",
+  "source": "startup",
+  "year": 2020,
+  "org": "Joro",
+  "domain": "climate",
+  "summary": "A consumer app that estimates your carbon footprint from card transactions and offers challenges and offsets to reduce it.",
+  "tags": [
+   "carbon accounting",
+   "personal finance data",
+   "gamification",
+   "offsets",
+   "consumer app"
+  ],
+  "url": null
+ },
+ {
+  "id": "stu-024",
+  "title": "Climeworks",
+  "source": "startup",
+  "year": 2009,
+  "org": "Climeworks AG",
+  "domain": "climate",
+  "summary": "Builds direct air capture plants that filter CO2 from ambient air for permanent underground storage, selling removal subscriptions to businesses and individuals.",
+  "tags": [
+   "carbon capture",
+   "hardware",
+   "carbon removal",
+   "subscription",
+   "deep tech"
+  ],
+  "url": "https://climeworks.com"
+ },
+ {
+  "id": "stu-025",
+  "title": "Octopus Energy Kraken",
+  "source": "startup",
+  "year": 2016,
+  "org": "Octopus Energy",
+  "domain": "energy",
+  "summary": "An energy retailer whose Kraken platform runs smart tariffs that shift usage to cheap, green hours and controls home batteries, EVs and heat pumps.",
+  "tags": [
+   "smart tariffs",
+   "demand response",
+   "platform licensing",
+   "ev charging",
+   "home energy"
+  ],
+  "url": "https://octopus.energy"
+ },
+ {
+  "id": "stu-026",
+  "title": "Sense",
+  "source": "startup",
+  "year": 2013,
+  "org": "Sense Labs",
+  "domain": "energy",
+  "summary": "A home energy monitor clipped into the electrical panel that identifies individual appliances from their electrical signatures.",
+  "tags": [
+   "energy disaggregation",
+   "smart meter",
+   "home energy",
+   "hardware",
+   "machine learning"
+  ],
+  "url": "https://sense.com"
+ },
+ {
+  "id": "stu-027",
+  "title": "Onfleet",
+  "source": "startup",
+  "year": 2012,
+  "org": "Onfleet Inc.",
+  "domain": "logistics",
+  "summary": "Last-mile delivery management software with route optimisation, driver apps, real-time tracking and proof of delivery for local businesses.",
+  "tags": [
+   "last-mile delivery",
+   "route optimisation",
+   "driver app",
+   "real-time tracking",
+   "saas"
+  ],
+  "url": "https://onfleet.com"
+ },
+ {
+  "id": "stu-028",
+  "title": "Flexport",
+  "source": "startup",
+  "year": 2013,
+  "org": "Flexport Inc.",
+  "domain": "logistics",
+  "summary": "A digital freight forwarder that gives shippers one platform to book, track and finance international shipments with customs brokerage.",
+  "tags": [
+   "freight forwarding",
+   "supply chain visibility",
+   "customs",
+   "platform",
+   "b2b"
+  ],
+  "url": "https://www.flexport.com"
+ },
+ {
+  "id": "stu-029",
+  "title": "Starship Technologies",
+  "source": "startup",
+  "year": 2014,
+  "org": "Starship Technologies",
+  "domain": "logistics",
+  "summary": "Operates autonomous sidewalk robots that deliver food and groceries on university campuses and in cities.",
+  "tags": [
+   "robotics",
+   "autonomous delivery",
+   "last-mile delivery",
+   "campus",
+   "hardware"
+  ],
+  "url": "https://www.starship.xyz"
+ },
+ {
+  "id": "stu-030",
+  "title": "Shiprocket",
+  "source": "startup",
+  "year": 2017,
+  "org": "BigFoot Retail Solutions",
+  "domain": "logistics",
+  "summary": "An Indian shipping aggregator that lets small online sellers compare couriers, print labels and manage returns and cash-on-delivery remittance.",
+  "tags": [
+   "shipping aggregator",
+   "e-commerce",
+   "courier comparison",
+   "small business",
+   "cod"
+  ],
+  "url": "https://www.shiprocket.in"
+ },
+ {
+  "id": "stu-031",
+  "title": "Darktrace",
+  "source": "startup",
+  "year": 2013,
+  "org": "Darktrace plc",
+  "domain": "security",
+  "summary": "Self-learning AI that models normal behaviour across a company's network, cloud and email to detect and autonomously respond to threats.",
+  "tags": [
+   "anomaly detection",
+   "autonomous response",
+   "network security",
+   "email security",
+   "enterprise"
+  ],
+  "url": "https://darktrace.com"
+ },
+ {
+  "id": "stu-032",
+  "title": "1Password",
+  "source": "startup",
+  "year": 2006,
+  "org": "AgileBits",
+  "domain": "security",
+  "summary": "A password manager for families and businesses with end-to-end encrypted vaults, breach alerts and passkey support.",
+  "tags": [
+   "password manager",
+   "encryption",
+   "passkeys",
+   "subscription",
+   "b2b"
+  ],
+  "url": "https://1password.com"
+ },
+ {
+  "id": "stu-033",
+  "title": "Snyk",
+  "source": "startup",
+  "year": 2015,
+  "org": "Snyk Ltd.",
+  "domain": "developer-tools",
+  "summary": "Developer security tooling that scans code, open-source dependencies, containers and infrastructure-as-code for vulnerabilities, with fix pull requests.",
+  "tags": [
+   "vulnerability management",
+   "dependency scanning",
+   "ide plugin",
+   "pull requests",
+   "developer experience"
+  ],
+  "url": "https://snyk.io"
+ },
+ {
+  "id": "stu-034",
+  "title": "GitHub Copilot",
+  "source": "startup",
+  "year": 2021,
+  "org": "GitHub (Microsoft)",
+  "domain": "developer-tools",
+  "summary": "An AI pair programmer in the editor that suggests code completions, whole functions and chat-based explanations using large language models.",
+  "tags": [
+   "code generation",
+   "large language models",
+   "ide plugin",
+   "subscription",
+   "developer experience"
+  ],
+  "url": "https://github.com/features/copilot"
+ },
+ {
+  "id": "stu-035",
+  "title": "CodeRabbit",
+  "source": "startup",
+  "year": 2023,
+  "org": "CodeRabbit Inc.",
+  "domain": "developer-tools",
+  "summary": "AI code review that comments on pull requests with line-by-line suggestions, summaries and security findings, learning from team feedback.",
+  "tags": [
+   "code review",
+   "large language models",
+   "pull requests",
+   "github integration",
+   "saas"
+  ],
+  "url": "https://coderabbit.ai"
+ },
+ {
+  "id": "stu-036",
+  "title": "Vercel",
+  "source": "startup",
+  "year": 2015,
+  "org": "Vercel Inc.",
+  "domain": "developer-tools",
+  "summary": "A frontend cloud for deploying web apps with preview deployments per pull request, a global edge network and serverless functions.",
+  "tags": [
+   "deployment",
+   "preview environments",
+   "serverless",
+   "developer experience",
+   "usage-based pricing"
+  ],
+  "url": "https://vercel.com"
+ },
+ {
+  "id": "stu-037",
+  "title": "Notion",
+  "source": "startup",
+  "year": 2016,
+  "org": "Notion Labs",
+  "domain": "hr-work",
+  "summary": "An all-in-one workspace combining docs, wikis, databases and project boards with AI writing and search across a team's knowledge.",
+  "tags": [
+   "collaboration",
+   "knowledge base",
+   "templates",
+   "freemium",
+   "ai assistant"
+  ],
+  "url": "https://www.notion.so"
+ },
+ {
+  "id": "stu-038",
+  "title": "Deel",
+  "source": "startup",
+  "year": 2019,
+  "org": "Deel Inc.",
+  "domain": "hr-work",
+  "summary": "Global payroll and compliance platform for hiring employees and contractors in 150+ countries via an employer-of-record model.",
+  "tags": [
+   "payroll",
+   "compliance",
+   "employer of record",
+   "global hiring",
+   "saas"
+  ],
+  "url": "https://www.deel.com"
+ },
+ {
+  "id": "stu-039",
+  "title": "HireVue",
+  "source": "startup",
+  "year": 2004,
+  "org": "HireVue Inc.",
+  "domain": "hr-work",
+  "summary": "Video interviewing and assessment software for large employers with structured interviews, scheduling automation and game-based assessments.",
+  "tags": [
+   "video interviews",
+   "assessments",
+   "recruiting",
+   "automation",
+   "enterprise"
+  ],
+  "url": "https://www.hirevue.com"
+ },
+ {
+  "id": "stu-040",
+  "title": "Teal",
+  "source": "startup",
+  "year": 2019,
+  "org": "Teal HQ",
+  "domain": "hr-work",
+  "summary": "A job-search toolkit with an AI resume builder that tailors resumes to job descriptions, a job tracker and keyword matching.",
+  "tags": [
+   "resume builder",
+   "job tracker",
+   "keyword matching",
+   "ai writing",
+   "freemium"
+  ],
+  "url": "https://www.tealhq.com"
+ },
+ {
+  "id": "stu-041",
+  "title": "Harvey",
+  "source": "startup",
+  "year": 2022,
+  "org": "Counsel AI Corp.",
+  "domain": "legal",
+  "summary": "Generative AI for law firms that drafts, researches and reviews documents on models tuned for legal work, deployed at large firms.",
+  "tags": [
+   "legal ai",
+   "large language models",
+   "document review",
+   "research",
+   "enterprise"
+  ],
+  "url": "https://www.harvey.ai"
+ },
+ {
+  "id": "stu-042",
+  "title": "DoNotPay",
+  "source": "startup",
+  "year": 2015,
+  "org": "DoNotPay Inc.",
+  "domain": "legal",
+  "summary": "A consumer 'robot lawyer' that helps users contest parking tickets, cancel subscriptions and file small claims with automated letters.",
+  "tags": [
+   "consumer legal",
+   "automation",
+   "chatbot",
+   "subscription",
+   "document generation"
+  ],
+  "url": null
+ },
+ {
+  "id": "stu-043",
+  "title": "Be My Eyes",
+  "source": "startup",
+  "year": 2015,
+  "org": "Be My Eyes",
+  "domain": "accessibility",
+  "summary": "Connects blind and low-vision people with sighted volunteers over live video, and offers an AI visual assistant that describes photos.",
+  "tags": [
+   "visually impaired",
+   "volunteer network",
+   "video calls",
+   "ai image description",
+   "free for users"
+  ],
+  "url": "https://www.bemyeyes.com"
+ },
+ {
+  "id": "stu-044",
+  "title": "Seeing AI",
+  "source": "startup",
+  "year": 2017,
+  "org": "Microsoft",
+  "domain": "accessibility",
+  "summary": "A talking camera app for blind users that reads text, identifies products by barcode, describes scenes and recognises people.",
+  "tags": [
+   "visually impaired",
+   "ocr",
+   "scene description",
+   "barcode scanning",
+   "free app"
+  ],
+  "url": "https://www.seeingai.com"
+ },
+ {
+  "id": "stu-045",
+  "title": "Otter.ai",
+  "source": "startup",
+  "year": 2016,
+  "org": "AISense Inc.",
+  "domain": "media-creator",
+  "summary": "Real-time meeting transcription and notes with speaker identification, summaries and action items that integrate with Zoom and Google Meet.",
+  "tags": [
+   "speech recognition",
+   "meeting notes",
+   "summarisation",
+   "integrations",
+   "freemium"
+  ],
+  "url": "https://otter.ai"
+ },
+ {
+  "id": "stu-046",
+  "title": "Descript",
+  "source": "startup",
+  "year": 2017,
+  "org": "Descript Inc.",
+  "domain": "media-creator",
+  "summary": "Edit audio and video by editing the transcript, with overdub voice cloning, filler-word removal and screen recording for creators.",
+  "tags": [
+   "video editing",
+   "transcription",
+   "voice cloning",
+   "creator tools",
+   "subscription"
+  ],
+  "url": "https://www.descript.com"
+ },
+ {
+  "id": "stu-047",
+  "title": "Canva",
+  "source": "startup",
+  "year": 2012,
+  "org": "Canva Pty Ltd",
+  "domain": "media-creator",
+  "summary": "A browser-based design tool with templates for social posts, presentations and print, plus AI image generation and brand kits for teams.",
+  "tags": [
+   "templates",
+   "design tool",
+   "freemium",
+   "ai image generation",
+   "collaboration"
+  ],
+  "url": "https://www.canva.com"
+ },
+ {
+  "id": "stu-048",
+  "title": "Discord",
+  "source": "startup",
+  "year": 2015,
+  "org": "Discord Inc.",
+  "domain": "social-community",
+  "summary": "Voice, video and text chat organised into community servers, popular with gamers, study groups and online communities.",
+  "tags": [
+   "community",
+   "voice chat",
+   "moderation tools",
+   "freemium",
+   "bots"
+  ],
+  "url": "https://discord.com"
+ },
+ {
+  "id": "stu-049",
+  "title": "Nextdoor",
+  "source": "startup",
+  "year": 2011,
+  "org": "Nextdoor Holdings",
+  "domain": "social-community",
+  "summary": "A neighbourhood social network for local news, recommendations, lost pets and selling items to verified neighbours.",
+  "tags": [
+   "local community",
+   "verification",
+   "marketplace",
+   "advertising",
+   "social network"
+  ],
+  "url": "https://nextdoor.com"
+ },
+ {
+  "id": "stu-050",
+  "title": "Airbnb",
+  "source": "startup",
+  "year": 2008,
+  "org": "Airbnb Inc.",
+  "domain": "travel",
+  "summary": "A marketplace for short-term stays and experiences hosted by individuals, with reviews, secure payments and dynamic pricing tools for hosts.",
+  "tags": [
+   "marketplace",
+   "reviews",
+   "dynamic pricing",
+   "trust and safety",
+   "commission model"
+  ],
+  "url": "https://www.airbnb.com"
+ },
+ {
+  "id": "stu-051",
+  "title": "Wanderlog",
+  "source": "startup",
+  "year": 2019,
+  "org": "Wanderlog Inc.",
+  "domain": "travel",
+  "summary": "A collaborative trip planner that builds itineraries on a map, imports reservations from email and optimises routes between places.",
+  "tags": [
+   "itinerary planning",
+   "collaboration",
+   "maps",
+   "email import",
+   "freemium"
+  ],
+  "url": "https://wanderlog.com"
+ },
+ {
+  "id": "stu-052",
+  "title": "Zillow Zestimate",
+  "source": "startup",
+  "year": 2006,
+  "org": "Zillow Group",
+  "domain": "real-estate",
+  "summary": "Automated home value estimates for millions of properties using public records, listing data and computer vision on photos.",
+  "tags": [
+   "valuation model",
+   "computer vision",
+   "public records",
+   "advertising",
+   "marketplace"
+  ],
+  "url": "https://www.zillow.com"
+ },
+ {
+  "id": "stu-053",
+  "title": "NoBroker",
+  "source": "startup",
+  "year": 2014,
+  "org": "NoBroker Technologies",
+  "domain": "real-estate",
+  "summary": "An Indian property platform connecting owners and tenants directly without brokers, with rental agreements, packers and home services.",
+  "tags": [
+   "marketplace",
+   "brokerage-free",
+   "rental agreements",
+   "subscription",
+   "home services"
+  ],
+  "url": "https://www.nobroker.in"
+ },
+ {
+  "id": "stu-054",
+  "title": "Tesla Autopilot",
+  "source": "startup",
+  "year": 2014,
+  "org": "Tesla Inc.",
+  "domain": "mobility",
+  "summary": "A camera-based driver assistance system providing lane keeping, adaptive cruise and navigation on highways, trained on fleet data.",
+  "tags": [
+   "autonomous driving",
+   "computer vision",
+   "fleet learning",
+   "automotive",
+   "over-the-air updates"
+  ],
+  "url": "https://www.tesla.com/autopilot"
+ },
+ {
+  "id": "stu-055",
+  "title": "Bird",
+  "source": "startup",
+  "year": 2017,
+  "org": "Bird Global",
+  "domain": "mobility",
+  "summary": "Dockless shared e-scooters unlocked by app, with fleet operations for charging and rebalancing across cities.",
+  "tags": [
+   "micromobility",
+   "fleet operations",
+   "mobile app",
+   "pay-per-ride",
+   "iot"
+  ],
+  "url": null
+ },
+ {
+  "id": "stu-056",
+  "title": "Samsara",
+  "source": "startup",
+  "year": 2015,
+  "org": "Samsara Inc.",
+  "domain": "iot-hardware",
+  "summary": "Connected operations cloud with IoT sensors and dashcams for fleets and industrial sites, covering telematics, safety scoring and equipment monitoring.",
+  "tags": [
+   "industrial iot",
+   "telematics",
+   "dashcams",
+   "safety scoring",
+   "saas"
+  ],
+  "url": "https://www.samsara.com"
+ },
+ {
+  "id": "stu-057",
+  "title": "Ginkgo Bioworks",
+  "source": "startup",
+  "year": 2008,
+  "org": "Ginkgo Bioworks",
+  "domain": "biotech",
+  "summary": "A cell programming platform with automated foundries that engineer organisms for pharma, agriculture and industrial customers.",
+  "tags": [
+   "synthetic biology",
+   "lab automation",
+   "platform",
+   "b2b",
+   "deep tech"
+  ],
+  "url": "https://www.ginkgobioworks.com"
+ },
+ {
+  "id": "stu-058",
+  "title": "Plantix",
+  "source": "startup",
+  "year": 2015,
+  "org": "PEAT GmbH",
+  "domain": "agriculture",
+  "summary": "A free smartphone app where farmers photograph sick crops to get an AI diagnosis and treatment advice, used by millions in India.",
+  "tags": [
+   "computer vision",
+   "plant disease",
+   "mobile app",
+   "farmer community",
+   "emerging markets"
+  ],
+  "url": "https://plantix.net"
+ },
+ {
+  "id": "stu-059",
+  "title": "DeHaat",
+  "source": "startup",
+  "year": 2012,
+  "org": "Green Agrevolution",
+  "domain": "agriculture",
+  "summary": "An Indian agritech platform giving farmers seeds, fertilisers, crop advisory and market linkages through village micro-entrepreneurs and an app.",
+  "tags": [
+   "farmer marketplace",
+   "crop advisory",
+   "market linkage",
+   "rural distribution",
+   "emerging markets"
+  ],
+  "url": "https://agrevolution.in"
+ },
+ {
+  "id": "stu-060",
+  "title": "FarmLogs",
+  "source": "startup",
+  "year": 2012,
+  "org": "FarmLogs (Bushel)",
+  "domain": "agriculture",
+  "summary": "Farm management software that tracks field activity, rainfall and crop health from satellite imagery, with profit planning for row-crop farmers.",
+  "tags": [
+   "farm management",
+   "satellite imagery",
+   "crop health",
+   "saas",
+   "analytics"
+  ],
+  "url": null
+ },
+ {
+  "id": "stu-061",
+  "title": "Aadhaar-enabled DigiLocker",
+  "source": "startup",
+  "year": 2015,
+  "org": "Government of India",
+  "domain": "govtech",
+  "summary": "A digital document wallet where citizens store government-issued certificates that agencies can verify directly from issuers.",
+  "tags": [
+   "digital identity",
+   "document verification",
+   "government",
+   "privacy",
+   "public infrastructure"
+  ],
+  "url": "https://www.digilocker.gov.in"
+ },
+ {
+  "id": "stu-062",
+  "title": "Roblox",
+  "source": "startup",
+  "year": 2006,
+  "org": "Roblox Corporation",
+  "domain": "gaming",
+  "summary": "A platform where users build and play multiplayer games, with a creator economy paid out through the Robux virtual currency.",
+  "tags": [
+   "user generated content",
+   "creator economy",
+   "virtual currency",
+   "multiplayer",
+   "platform"
+  ],
+  "url": "https://www.roblox.com"
+ },
+ {
+  "id": "rep-001",
+  "title": "huggingface/transformers",
+  "source": "repo",
+  "year": 2018,
+  "org": "Hugging Face",
+  "domain": "ai-ml",
+  "summary": "State-of-the-art pretrained models for text, vision and audio with a unified API for PyTorch, TensorFlow and JAX. Thousands of checkpoints are shared on the Hub.",
+  "tags": [
+   "pretrained models",
+   "nlp",
+   "transformer",
+   "model hub",
+   "python library"
+  ],
+  "url": "https://github.com/huggingface/transformers"
+ },
+ {
+  "id": "rep-002",
+  "title": "langchain-ai/langchain",
+  "source": "repo",
+  "year": 2022,
+  "org": "LangChain",
+  "domain": "ai-ml",
+  "summary": "A framework for building LLM applications by composing prompts, retrievers, tools and agents, with integrations for many model providers and vector stores.",
+  "tags": [
+   "llm framework",
+   "agents",
+   "retrieval augmented generation",
+   "integrations",
+   "python library"
+  ],
+  "url": "https://github.com/langchain-ai/langchain"
+ },
+ {
+  "id": "rep-003",
+  "title": "facebookresearch/faiss",
+  "source": "repo",
+  "year": 2017,
+  "org": "Meta AI Research",
+  "domain": "ai-ml",
+  "summary": "A library for efficient similarity search and clustering of dense vectors, with CPU and GPU indexes that scale to billions of embeddings.",
+  "tags": [
+   "vector search",
+   "nearest neighbour",
+   "gpu",
+   "similarity search",
+   "c++ library"
+  ],
+  "url": "https://github.com/facebookresearch/faiss"
+ },
+ {
+  "id": "rep-004",
+  "title": "chroma-core/chroma",
+  "source": "repo",
+  "year": 2022,
+  "org": "Chroma",
+  "domain": "ai-ml",
+  "summary": "An open-source embedding database for AI applications that stores documents with embeddings and metadata and supports filtered similarity queries.",
+  "tags": [
+   "vector database",
+   "embeddings",
+   "semantic search",
+   "metadata filtering",
+   "python library"
+  ],
+  "url": "https://github.com/chroma-core/chroma"
+ },
+ {
+  "id": "rep-005",
+  "title": "UKPLab/sentence-transformers",
+  "source": "repo",
+  "year": 2019,
+  "org": "UKP Lab",
+  "domain": "ai-ml",
+  "summary": "Compute dense sentence and paragraph embeddings with pretrained models for semantic search, clustering and paraphrase mining.",
+  "tags": [
+   "sentence embeddings",
+   "semantic search",
+   "clustering",
+   "pretrained models",
+   "python library"
+  ],
+  "url": "https://github.com/UKPLab/sentence-transformers"
+ },
+ {
+  "id": "rep-006",
+  "title": "dmlc/xgboost",
+  "source": "repo",
+  "year": 2014,
+  "org": "DMLC",
+  "domain": "ai-ml",
+  "summary": "Optimised distributed gradient boosting library for tabular data with Python, R and JVM bindings, GPU training and native SHAP contributions.",
+  "tags": [
+   "gradient boosting",
+   "tabular data",
+   "gpu",
+   "distributed training",
+   "explainability"
+  ],
+  "url": "https://github.com/dmlc/xgboost"
+ },
+ {
+  "id": "rep-007",
+  "title": "microsoft/LightGBM",
+  "source": "repo",
+  "year": 2016,
+  "org": "Microsoft",
+  "domain": "ai-ml",
+  "summary": "A fast gradient boosting framework using histogram-based, leaf-wise tree growth, efficient on large tabular datasets with low memory use.",
+  "tags": [
+   "gradient boosting",
+   "tabular data",
+   "efficiency",
+   "ranking",
+   "python library"
+  ],
+  "url": "https://github.com/microsoft/LightGBM"
+ },
+ {
+  "id": "rep-008",
+  "title": "shap/shap",
+  "source": "repo",
+  "year": 2017,
+  "org": "Scott Lundberg",
+  "domain": "ai-ml",
+  "summary": "A game-theoretic approach to explaining the output of any machine learning model, with fast exact algorithms for tree ensembles and rich plots.",
+  "tags": [
+   "explainability",
+   "shapley values",
+   "visualisation",
+   "interpretability",
+   "python library"
+  ],
+  "url": "https://github.com/shap/shap"
+ },
+ {
+  "id": "rep-009",
+  "title": "ollama/ollama",
+  "source": "repo",
+  "year": 2023,
+  "org": "Ollama",
+  "domain": "ai-ml",
+  "summary": "Run large language models such as Llama and Mistral locally with a simple CLI and REST API, packaging weights and configuration together.",
+  "tags": [
+   "local llm",
+   "cli",
+   "rest api",
+   "offline-first",
+   "model packaging"
+  ],
+  "url": "https://github.com/ollama/ollama"
+ },
+ {
+  "id": "rep-010",
+  "title": "openai/whisper",
+  "source": "repo",
+  "year": 2022,
+  "org": "OpenAI",
+  "domain": "media-creator",
+  "summary": "Robust multilingual speech recognition model and inference code for transcription, translation and language identification.",
+  "tags": [
+   "speech recognition",
+   "transcription",
+   "multilingual",
+   "pretrained models",
+   "audio"
+  ],
+  "url": "https://github.com/openai/whisper"
+ },
+ {
+  "id": "rep-011",
+  "title": "AUTOMATIC1111/stable-diffusion-webui",
+  "source": "repo",
+  "year": 2022,
+  "org": "AUTOMATIC1111",
+  "domain": "media-creator",
+  "summary": "A browser interface for Stable Diffusion with text-to-image, inpainting, upscaling and a large extension ecosystem.",
+  "tags": [
+   "image generation",
+   "diffusion",
+   "web ui",
+   "extensions",
+   "creative tools"
+  ],
+  "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui"
+ },
+ {
+  "id": "rep-012",
+  "title": "excalidraw/excalidraw",
+  "source": "repo",
+  "year": 2020,
+  "org": "Excalidraw",
+  "domain": "developer-tools",
+  "summary": "A virtual whiteboard for hand-drawn-style diagrams with real-time collaboration and end-to-end encrypted sharing.",
+  "tags": [
+   "whiteboard",
+   "real-time collaboration",
+   "diagrams",
+   "encryption",
+   "web app"
+  ],
+  "url": "https://github.com/excalidraw/excalidraw"
+ },
+ {
+  "id": "rep-013",
+  "title": "supabase/supabase",
+  "source": "repo",
+  "year": 2020,
+  "org": "Supabase",
+  "domain": "developer-tools",
+  "summary": "An open-source Firebase alternative providing Postgres, authentication, storage, realtime subscriptions and edge functions.",
+  "tags": [
+   "backend as a service",
+   "postgres",
+   "authentication",
+   "realtime",
+   "open source"
+  ],
+  "url": "https://github.com/supabase/supabase"
+ },
+ {
+  "id": "rep-014",
+  "title": "microsoft/vscode",
+  "source": "repo",
+  "year": 2015,
+  "org": "Microsoft",
+  "domain": "developer-tools",
+  "summary": "A lightweight, extensible source code editor with debugging, Git integration, IntelliSense and a large extension marketplace.",
+  "tags": [
+   "code editor",
+   "extensions",
+   "debugging",
+   "git integration",
+   "typescript"
+  ],
+  "url": "https://github.com/microsoft/vscode"
+ },
+ {
+  "id": "rep-015",
+  "title": "reviewdog/reviewdog",
+  "source": "repo",
+  "year": 2016,
+  "org": "reviewdog",
+  "domain": "developer-tools",
+  "summary": "Posts linter and static analysis results as review comments on pull requests in GitHub, GitLab and Bitbucket.",
+  "tags": [
+   "code review",
+   "static analysis",
+   "pull requests",
+   "ci integration",
+   "linting"
+  ],
+  "url": "https://github.com/reviewdog/reviewdog"
+ },
+ {
+  "id": "rep-016",
+  "title": "semgrep/semgrep",
+  "source": "repo",
+  "year": 2020,
+  "org": "Semgrep",
+  "domain": "security",
+  "summary": "Lightweight static analysis for many languages using code-like patterns to find bugs and security issues, with CI integration.",
+  "tags": [
+   "static analysis",
+   "security scanning",
+   "pattern matching",
+   "ci integration",
+   "rules"
+  ],
+  "url": "https://github.com/semgrep/semgrep"
+ },
+ {
+  "id": "rep-017",
+  "title": "aquasecurity/trivy",
+  "source": "repo",
+  "year": 2019,
+  "org": "Aqua Security",
+  "domain": "security",
+  "summary": "A scanner for vulnerabilities in containers, filesystems, Git repositories and Kubernetes, plus secrets and misconfigurations.",
+  "tags": [
+   "vulnerability management",
+   "container scanning",
+   "secrets detection",
+   "kubernetes",
+   "cli"
+  ],
+  "url": "https://github.com/aquasecurity/trivy"
+ },
+ {
+  "id": "rep-018",
+  "title": "bitwarden/server",
+  "source": "repo",
+  "year": 2016,
+  "org": "Bitwarden",
+  "domain": "security",
+  "summary": "The server of an open-source password manager with end-to-end encrypted vaults, organisations and self-hosting.",
+  "tags": [
+   "password manager",
+   "encryption",
+   "self-hosting",
+   "open source",
+   "organisations"
+  ],
+  "url": "https://github.com/bitwarden/server"
+ },
+ {
+  "id": "rep-019",
+  "title": "home-assistant/core",
+  "source": "repo",
+  "year": 2013,
+  "org": "Home Assistant",
+  "domain": "iot-hardware",
+  "summary": "Open-source home automation that puts local control and privacy first, integrating thousands of smart devices with automations and dashboards.",
+  "tags": [
+   "smart home",
+   "automation",
+   "local control",
+   "integrations",
+   "privacy"
+  ],
+  "url": "https://github.com/home-assistant/core"
+ },
+ {
+  "id": "rep-020",
+  "title": "esphome/esphome",
+  "source": "repo",
+  "year": 2018,
+  "org": "ESPHome",
+  "domain": "iot-hardware",
+  "summary": "Configure ESP32 and ESP8266 microcontrollers with YAML to build custom sensors and smart devices that integrate with Home Assistant.",
+  "tags": [
+   "microcontrollers",
+   "iot sensors",
+   "yaml configuration",
+   "firmware",
+   "smart home"
+  ],
+  "url": "https://github.com/esphome/esphome"
+ },
+ {
+  "id": "rep-021",
+  "title": "tensorflow/tflite-micro",
+  "source": "repo",
+  "year": 2020,
+  "org": "TensorFlow",
+  "domain": "iot-hardware",
+  "summary": "Run machine learning models on microcontrollers and other devices with only kilobytes of memory, for always-on audio and sensor tasks.",
+  "tags": [
+   "tinyml",
+   "edge ai",
+   "microcontrollers",
+   "quantisation",
+   "embedded"
+  ],
+  "url": "https://github.com/tensorflow/tflite-micro"
+ },
+ {
+  "id": "rep-022",
+  "title": "spMohanty/PlantVillage-Dataset",
+  "source": "repo",
+  "year": 2016,
+  "org": "S. P. Mohanty",
+  "domain": "agriculture",
+  "summary": "Leaf images of healthy and diseased crops across 38 classes, used to train and benchmark plant disease classifiers.",
+  "tags": [
+   "dataset",
+   "plant disease",
+   "computer vision",
+   "benchmark",
+   "open data"
+  ],
+  "url": "https://github.com/spMohanty/PlantVillage-Dataset"
+ },
+ {
+  "id": "rep-023",
+  "title": "farmOS/farmOS",
+  "source": "repo",
+  "year": 2014,
+  "org": "farmOS",
+  "domain": "agriculture",
+  "summary": "A web-based farm management and record-keeping app for planning, logging field activities and tracking assets and sensors.",
+  "tags": [
+   "farm management",
+   "record keeping",
+   "iot sensors",
+   "open source",
+   "self-hosting"
+  ],
+  "url": "https://github.com/farmOS/farmOS"
+ },
+ {
+  "id": "rep-024",
+  "title": "openemr/openemr",
+  "source": "repo",
+  "year": 2002,
+  "org": "OpenEMR",
+  "domain": "health",
+  "summary": "An open-source electronic health records and practice management system with scheduling, billing, e-prescribing and patient portals.",
+  "tags": [
+   "electronic health records",
+   "practice management",
+   "billing",
+   "patient portal",
+   "hipaa compliance"
+  ],
+  "url": "https://github.com/openemr/openemr"
+ },
+ {
+  "id": "rep-025",
+  "title": "MONAI/MONAI",
+  "source": "repo",
+  "year": 2020,
+  "org": "Project MONAI",
+  "domain": "health",
+  "summary": "A PyTorch-based framework for deep learning in medical imaging with domain-specific transforms, networks and training workflows.",
+  "tags": [
+   "medical imaging",
+   "deep learning",
+   "segmentation",
+   "pytorch",
+   "research tool"
+  ],
+  "url": "https://github.com/Project-MONAI/MONAI"
+ },
+ {
+  "id": "rep-026",
+  "title": "openmrs/openmrs-core",
+  "source": "repo",
+  "year": 2006,
+  "org": "OpenMRS",
+  "domain": "health",
+  "summary": "An open-source medical record platform used in low-resource settings, customisable for HIV, TB and maternal health programs.",
+  "tags": [
+   "electronic health records",
+   "emerging markets",
+   "open source",
+   "modular",
+   "public health"
+  ],
+  "url": "https://github.com/openmrs/openmrs-core"
+ },
+ {
+  "id": "rep-027",
+  "title": "moodle/moodle",
+  "source": "repo",
+  "year": 2002,
+  "org": "Moodle",
+  "domain": "education",
+  "summary": "The most widely used open-source learning management system, with courses, quizzes, gradebooks and plugins for schools and universities.",
+  "tags": [
+   "learning management system",
+   "quizzes",
+   "gradebook",
+   "plugins",
+   "open source"
+  ],
+  "url": "https://github.com/moodle/moodle"
+ },
+ {
+  "id": "rep-028",
+  "title": "open-spaced-repetition/fsrs4anki",
+  "source": "repo",
+  "year": 2022,
+  "org": "Open Spaced Repetition",
+  "domain": "education",
+  "summary": "A modern spaced repetition scheduler for Anki that models memory stability and difficulty to schedule reviews more efficiently.",
+  "tags": [
+   "spaced repetition",
+   "memory model",
+   "flashcards",
+   "scheduling",
+   "optimisation"
+  ],
+  "url": "https://github.com/open-spaced-repetition/fsrs4anki"
+ },
+ {
+  "id": "rep-029",
+  "title": "oppia/oppia",
+  "source": "repo",
+  "year": 2014,
+  "org": "Oppia Foundation",
+  "domain": "education",
+  "summary": "An online platform for interactive, story-based lessons that give personalised feedback, aimed at learners without access to quality education.",
+  "tags": [
+   "interactive lessons",
+   "feedback",
+   "nonprofit",
+   "offline-first",
+   "localisation"
+  ],
+  "url": "https://github.com/oppia/oppia"
+ },
+ {
+  "id": "rep-030",
+  "title": "actualbudget/actual",
+  "source": "repo",
+  "year": 2019,
+  "org": "Actual Budget",
+  "domain": "fintech",
+  "summary": "A local-first personal finance app with envelope budgeting, bank sync and multi-device sync, open source and self-hostable.",
+  "tags": [
+   "budgeting",
+   "local-first",
+   "bank sync",
+   "self-hosting",
+   "personal finance"
+  ],
+  "url": "https://github.com/actualbudget/actual"
+ },
+ {
+  "id": "rep-031",
+  "title": "firefly-iii/firefly-iii",
+  "source": "repo",
+  "year": 2014,
+  "org": "Firefly III",
+  "domain": "fintech",
+  "summary": "A self-hosted personal finance manager with double-entry bookkeeping, budgets, rules and reports.",
+  "tags": [
+   "personal finance",
+   "self-hosting",
+   "budgeting",
+   "rules engine",
+   "reports"
+  ],
+  "url": "https://github.com/firefly-iii/firefly-iii"
+ },
+ {
+  "id": "rep-032",
+  "title": "maybe-finance/maybe",
+  "source": "repo",
+  "year": 2021,
+  "org": "Maybe Finance",
+  "domain": "fintech",
+  "summary": "An open-source personal finance and wealth management app tracking net worth, investments and accounts in one place.",
+  "tags": [
+   "personal finance",
+   "net worth tracking",
+   "investments",
+   "open source",
+   "dashboards"
+  ],
+  "url": "https://github.com/maybe-finance/maybe"
+ },
+ {
+  "id": "rep-033",
+  "title": "Open-Earth-Foundation/OpenClimate",
+  "source": "repo",
+  "year": 2021,
+  "org": "Open Earth Foundation",
+  "domain": "climate",
+  "summary": "An open data platform aggregating emissions and pledges of nations, regions, cities and companies to track progress toward climate goals.",
+  "tags": [
+   "open data",
+   "emissions tracking",
+   "climate accountability",
+   "dashboards",
+   "api"
+  ],
+  "url": null
+ },
+ {
+  "id": "rep-034",
+  "title": "carbon-app/carbon-footprint-calculator",
+  "source": "repo",
+  "year": 2020,
+  "org": "Open-source community",
+  "domain": "climate",
+  "summary": "A web calculator that estimates personal carbon footprint from travel, diet and home energy answers and suggests reduction actions.",
+  "tags": [
+   "carbon accounting",
+   "calculator",
+   "recommendations",
+   "web app",
+   "sustainability"
+  ],
+  "url": null
+ },
+ {
+  "id": "rep-035",
+  "title": "pvlib/pvlib-python",
+  "source": "repo",
+  "year": 2013,
+  "org": "pvlib",
+  "domain": "energy",
+  "summary": "Tools for simulating the performance of photovoltaic energy systems, including solar position, irradiance and module models.",
+  "tags": [
+   "solar",
+   "simulation",
+   "modelling",
+   "python library",
+   "renewables"
+  ],
+  "url": "https://github.com/pvlib/pvlib-python"
+ },
+ {
+  "id": "rep-036",
+  "title": "openenergymonitor/emonpi",
+  "source": "repo",
+  "year": 2015,
+  "org": "OpenEnergyMonitor",
+  "domain": "energy",
+  "summary": "Open hardware energy monitor for homes that logs electricity use, solar generation and temperature to a local dashboard.",
+  "tags": [
+   "energy monitoring",
+   "open hardware",
+   "home energy",
+   "dashboards",
+   "iot sensors"
+  ],
+  "url": "https://github.com/openenergymonitor/emonpi"
+ },
+ {
+  "id": "rep-037",
+  "title": "google/or-tools",
+  "source": "repo",
+  "year": 2010,
+  "org": "Google",
+  "domain": "logistics",
+  "summary": "Google's operations research suite for vehicle routing, scheduling, linear programming and constraint solving.",
+  "tags": [
+   "route optimisation",
+   "constraint solving",
+   "scheduling",
+   "linear programming",
+   "c++ library"
+  ],
+  "url": "https://github.com/google/or-tools"
+ },
+ {
+  "id": "rep-038",
+  "title": "Project-OSRM/osrm-backend",
+  "source": "repo",
+  "year": 2010,
+  "org": "OSRM",
+  "domain": "logistics",
+  "summary": "A high-performance routing engine for OpenStreetMap data that computes shortest paths, travel-time matrices and map matching.",
+  "tags": [
+   "routing engine",
+   "openstreetmap",
+   "travel time",
+   "maps",
+   "c++"
+  ],
+  "url": "https://github.com/Project-OSRM/osrm-backend"
+ },
+ {
+  "id": "rep-039",
+  "title": "autowarefoundation/autoware",
+  "source": "repo",
+  "year": 2015,
+  "org": "Autoware Foundation",
+  "domain": "mobility",
+  "summary": "Open-source software for autonomous driving covering perception, localisation, planning and control, built on ROS 2.",
+  "tags": [
+   "autonomous driving",
+   "robotics",
+   "perception",
+   "ros",
+   "planning"
+  ],
+  "url": "https://github.com/autowarefoundation/autoware"
+ },
+ {
+  "id": "rep-040",
+  "title": "commaai/openpilot",
+  "source": "repo",
+  "year": 2016,
+  "org": "comma.ai",
+  "domain": "mobility",
+  "summary": "An open-source driver assistance system that adds adaptive cruise and lane centering to supported cars using a dashcam device.",
+  "tags": [
+   "driver assistance",
+   "computer vision",
+   "automotive",
+   "hardware",
+   "open source"
+  ],
+  "url": "https://github.com/commaai/openpilot"
+ },
+ {
+  "id": "rep-041",
+  "title": "saleor/saleor",
+  "source": "repo",
+  "year": 2012,
+  "org": "Saleor",
+  "domain": "retail",
+  "summary": "A headless GraphQL commerce platform for building storefronts with products, checkout, payments and multichannel inventory.",
+  "tags": [
+   "e-commerce",
+   "headless",
+   "graphql",
+   "checkout",
+   "open source"
+  ],
+  "url": "https://github.com/saleor/saleor"
+ },
+ {
+  "id": "rep-042",
+  "title": "medusajs/medusa",
+  "source": "repo",
+  "year": 2020,
+  "org": "Medusa",
+  "domain": "retail",
+  "summary": "A modular open-source commerce engine for building custom storefronts, marketplaces and B2B shops with Node.js.",
+  "tags": [
+   "e-commerce",
+   "modular",
+   "marketplace",
+   "node.js",
+   "open source"
+  ],
+  "url": "https://github.com/medusajs/medusa"
+ },
+ {
+  "id": "rep-043",
+  "title": "frappe/hrms",
+  "source": "repo",
+  "year": 2022,
+  "org": "Frappe",
+  "domain": "hr-work",
+  "summary": "Open-source HR and payroll software covering recruitment, onboarding, attendance, leave, expense claims and payroll.",
+  "tags": [
+   "hr management",
+   "payroll",
+   "recruiting",
+   "attendance",
+   "open source"
+  ],
+  "url": "https://github.com/frappe/hrms"
+ },
+ {
+  "id": "rep-044",
+  "title": "srbhr/Resume-Matcher",
+  "source": "repo",
+  "year": 2023,
+  "org": "Saurabh Rai",
+  "domain": "hr-work",
+  "summary": "Compares a resume against job descriptions using embeddings and keyword extraction and suggests improvements to pass applicant tracking systems.",
+  "tags": [
+   "resume parsing",
+   "keyword matching",
+   "embeddings",
+   "ats optimisation",
+   "open source"
+  ],
+  "url": "https://github.com/srbhr/Resume-Matcher"
+ },
+ {
+  "id": "rep-045",
+  "title": "docassemble/docassemble",
+  "source": "repo",
+  "year": 2015,
+  "org": "Jonathan Pyle",
+  "domain": "legal",
+  "summary": "A guided interview system for assembling legal documents, widely used by legal aid organisations to help self-represented people.",
+  "tags": [
+   "document generation",
+   "guided interview",
+   "legal aid",
+   "access to justice",
+   "open source"
+  ],
+  "url": "https://github.com/jhpyle/docassemble"
+ },
+ {
+  "id": "rep-046",
+  "title": "nvaccess/nvda",
+  "source": "repo",
+  "year": 2006,
+  "org": "NV Access",
+  "domain": "accessibility",
+  "summary": "A free, open-source screen reader for Windows that lets blind and vision-impaired people use computers through speech and braille.",
+  "tags": [
+   "screen reader",
+   "visually impaired",
+   "braille",
+   "speech synthesis",
+   "free software"
+  ],
+  "url": "https://github.com/nvaccess/nvda"
+ },
+ {
+  "id": "rep-047",
+  "title": "mastodon/mastodon",
+  "source": "repo",
+  "year": 2016,
+  "org": "Mastodon gGmbH",
+  "domain": "social-community",
+  "summary": "A free, decentralised social network server built on ActivityPub, where communities run their own moderated instances.",
+  "tags": [
+   "decentralisation",
+   "activitypub",
+   "moderation",
+   "social network",
+   "self-hosting"
+  ],
+  "url": "https://github.com/mastodon/mastodon"
+ },
+ {
+  "id": "rep-048",
+  "title": "discourse/discourse",
+  "source": "repo",
+  "year": 2013,
+  "org": "Discourse",
+  "domain": "social-community",
+  "summary": "A community discussion platform with trust levels, moderation tools, real-time notifications and plugins.",
+  "tags": [
+   "forum",
+   "community",
+   "moderation tools",
+   "trust levels",
+   "open source"
+  ],
+  "url": "https://github.com/discourse/discourse"
+ },
+ {
+  "id": "rep-049",
+  "title": "godotengine/godot",
+  "source": "repo",
+  "year": 2014,
+  "org": "Godot Engine",
+  "domain": "gaming",
+  "summary": "A free, open-source 2D and 3D game engine with a scene system, visual editor and its own scripting language.",
+  "tags": [
+   "game engine",
+   "2d",
+   "3d",
+   "editor",
+   "open source"
+  ],
+  "url": "https://github.com/godotengine/godot"
+ },
+ {
+  "id": "rep-050",
+  "title": "decidim/decidim",
+  "source": "repo",
+  "year": 2016,
+  "org": "Decidim",
+  "domain": "govtech",
+  "summary": "A participatory democracy platform for cities to run proposals, participatory budgeting, debates and consultations.",
+  "tags": [
+   "civic participation",
+   "participatory budgeting",
+   "government",
+   "transparency",
+   "open source"
+  ],
+  "url": "https://github.com/decidim/decidim"
+ },
+ {
+  "id": "rep-051",
+  "title": "TandoorRecipes/recipes",
+  "source": "repo",
+  "year": 2020,
+  "org": "Tandoor",
+  "domain": "food",
+  "summary": "A self-hosted recipe manager with meal planning, shopping lists and nutrition information.",
+  "tags": [
+   "recipes",
+   "meal planning",
+   "shopping list",
+   "self-hosting",
+   "nutrition"
+  ],
+  "url": "https://github.com/TandoorRecipes/recipes"
+ },
+ {
+  "id": "rep-052",
+  "title": "biopython/biopython",
+  "source": "repo",
+  "year": 1999,
+  "org": "Biopython",
+  "domain": "biotech",
+  "summary": "Python tools for computational molecular biology: sequence parsing, alignments, phylogenetics and access to bioinformatics databases.",
+  "tags": [
+   "bioinformatics",
+   "sequence analysis",
+   "python library",
+   "genomics",
+   "research tool"
+  ],
+  "url": "https://github.com/biopython/biopython"
+ }
+]

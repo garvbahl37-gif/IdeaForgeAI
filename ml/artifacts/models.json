@@ -1,0 +1,5 @@
+{
+ "originality": "LightGBM regressor (400 trees, 24 leaves)",
+ "feasibility": "XGBoost regressor (450 trees, depth 5)",
+ "market_demand": "LightGBM regressor (400 trees, 24 leaves)"
+}
