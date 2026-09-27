@@ -29,5 +29,5 @@
 - [x] Push to GitHub (garvbahl37-gif, sole contributor)
 - [x] Report: remove GitHub URL; update deployment rows to Vercel
 - [x] Deploy on Vercel (services: web, api, ml container; Neon Postgres) → https://ideaforge-ai-rouge.vercel.app
-  - [ ] GROQ_API_KEY to be added in Vercel project settings (user)
+  - [x] GROQ_API_KEY set in Vercel (production + preview); Groq explanations live
 - [x] Earlier Render deploy superseded by Vercel (Render services can be deleted)
