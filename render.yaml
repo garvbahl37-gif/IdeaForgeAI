@@ -24,7 +24,7 @@ services:
     runtime: node
     plan: free
     region: singapore
-    buildCommand: npm ci --prefix server && npm ci --prefix frontend && npm run build --prefix frontend
+    buildCommand: npm ci --prefix server --omit=dev && npm ci --prefix frontend --include=dev && npm run build --prefix frontend
     startCommand: node server/src/index.js
     healthCheckPath: /api/health
     envVars:
@@ -40,3 +40,5 @@ services:
         value: https://ideaforge-ml.onrender.com
       - key: ML_TIMEOUT_MS
         value: "90000"
+      - key: CORS_ORIGIN
+        value: https://ideaforge.onrender.com
