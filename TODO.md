@@ -31,3 +31,6 @@
 - [x] Deploy on Vercel (services: web, api, ml container; Neon Postgres) → https://ideaforge-ai-rouge.vercel.app
   - [x] GROQ_API_KEY set in Vercel (production + preview); Groq explanations live
 - [x] Earlier Render deploy superseded by Vercel (Render services can be deleted)
+
+## Round 3
+- [x] Project presentation deck (15 slides, IdeaForge look, real screenshots and numbers; downloads as .pptx)
